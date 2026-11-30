@@ -41,6 +41,30 @@ html,body,[class*="css"]{font-family:Inter,sans-serif}.stApp{background:#090511;
 .module-card{border:1px solid #392653;background:linear-gradient(145deg,#1c1030,#140b23);border-radius:13px;padding:1rem;min-height:88px}
 .module-card-title{font-weight:800;color:#fff;font-size:1rem;margin-bottom:.3rem}
 .module-card-note{font-size:.76rem;color:#ae9ac6}
+/* Overview charts are grouped as individual, purple themed cards. */
+[class*="st-key-overview-chart-"]{background:linear-gradient(145deg,#171023 0%,#110b1b 100%);border:1px solid #49305f;border-radius:16px;padding:1rem 1.05rem .9rem;box-shadow:0 8px 24px rgba(0,0,0,.16);height:100%}
+[class*="st-key-overview-chart-"] [data-testid="stAlert"]{background:#291735!important;border:0;border-left:4px solid #a77aff;border-radius:0 10px 10px 0;color:#f3eaff;padding:.8rem 1rem;margin:.7rem 0 0;box-shadow:none}
+[class*="st-key-overview-chart-"] [data-testid="stAlert"] *{background-color:transparent!important}
+[class*="st-key-overview-chart-"] [data-testid="stAlert"] p{color:#f3eaff;font-size:.88rem;line-height:1.55;margin:.1rem 0}
+[class*="st-key-overview-chart-"] [data-testid="stAlert"] svg{fill:#c5a2ff;color:#c5a2ff}
+[class*="st-key-overview-chart-"] [data-testid="stAlert"] strong{color:#d9a8ff;font-size:.8rem;letter-spacing:.04em}
+.st-key-overview-hero{background:linear-gradient(115deg,#291421 0%,#1a1020 72%);border:1px solid #69405b;border-radius:17px;padding:1.15rem 1.35rem;margin:.1rem 0 1.2rem}
+.st-key-page-hero{background:linear-gradient(115deg,#291421 0%,#1a1020 72%);border:1px solid #69405b;border-radius:17px;padding:1.15rem 1.35rem;margin:.1rem 0 1.2rem}
+.overview-kicker{color:#e6a0c5;font-size:.68rem;font-weight:800;letter-spacing:.15em;margin-bottom:.55rem}
+.overview-hero-title{font-size:2.1rem;font-weight:800;letter-spacing:-.04em;color:#fff;line-height:1.15}
+.overview-hero-copy{color:#dbcbd8;font-size:.98rem;margin-top:.55rem}
+.overview-hero-rule{width:3rem;height:4px;border-radius:4px;background:#a77aff;margin-top:1rem}
+.st-key-overview-filter-panel,.st-key-overview-confidence,.st-key-overview-scope-summary,.st-key-overview-section-state-snapshot,.st-key-overview-section-business-signals,.st-key-overview-section-trends,.st-key-overview-section-mix,.st-key-overview-section-footprint,.st-key-overview-section-map{background:#120d19;border:1px solid #403344;border-radius:14px;padding:1rem 1.05rem;margin:.75rem 0 1rem}
+.st-key-overview-filter-panel h3,.st-key-overview-scope-summary h3,.st-key-overview-confidence h3{margin-top:.15rem}
+.st-key-overview-confidence{background:linear-gradient(110deg,#1c1420,#17111c);padding:.8rem 1rem}
+.st-key-overview-confidence p{line-height:1.6}
+.st-key-page-filter-panel,[class*="st-key-page-section-"]{background:#120d19;border:1px solid #403344;border-radius:14px;padding:1rem 1.05rem;margin:.75rem 0 1rem}
+.st-key-page-filter-panel h3,[class*="st-key-page-section-"] h3{margin-top:.15rem}
+.st-key-page-section-summary [data-testid="stMetric"]{min-height:108px;background:linear-gradient(145deg,#2a1927,#201421);border-color:#57364e}
+[class*="st-key-page-chart-"]{background:linear-gradient(145deg,#171023 0%,#110b1b 100%);border:1px solid #49305f;border-radius:14px;padding:.9rem 1rem;box-shadow:0 6px 18px rgba(0,0,0,.14);height:100%}
+.st-key-overview-scope-summary [data-testid="stMetric"]{min-height:108px;background:linear-gradient(145deg,#2a1927,#201421);border-color:#57364e}
+.st-key-overview-section-business-signals [data-testid="stHorizontalBlock"]>div{background:#19111e;border:1px solid #38283e;border-radius:11px;padding:.8rem .9rem}
+.st-key-overview-section-trends>div>div>h3,.st-key-overview-section-mix>div>div>h3,.st-key-overview-section-footprint>div>div>h3,.st-key-overview-section-map>div>div>h3{margin-top:.1rem}
 /* PHONEPE_OVERVIEW_CLICKABLE_CARDS_V21 */
 .st-key-overview-card-transactions [data-testid="stButton"] > button,
 .st-key-overview-card-users [data-testid="stButton"] > button,
@@ -715,8 +739,8 @@ html,body{{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:
 </style></head><body>
 <div id="wrap">
 <canvas id="map" aria-label="Interactive PhonePe Pulse India map"></canvas>
-<div id="map-note"><b id="map-mode">Preparing map data…</b></div>
-<div id="map-controls"><button id="zoom-in" title="Zoom in">+</button><button id="zoom-out" title="Zoom out">−</button><button id="reset" title="Recenter">Reset</button></div>
+<div id="map-note"><b id="map-mode">Preparing map dataâ€¦</b></div>
+<div id="map-controls"><button id="zoom-in" title="Zoom in">+</button><button id="zoom-out" title="Zoom out">âˆ’</button><button id="reset" title="Recenter">Reset</button></div>
 <div id="map-tip"></div>
 <div id="map-legend" aria-label="Map colour and boundary legend">
   <div class="legend-title">HOW TO READ THIS MAP</div>
@@ -727,7 +751,7 @@ html,body{{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:
     <span class="legend-key"><i class="legend-line district"></i> District boundary</span>
     <span class="legend-key"><i class="legend-box"></i> Zero / no matched data</span>
   </div>
-  <div class="legend-note">Fill colour represents the selected metric. Blue → teal → amber → coral means lower → higher values. The range is recalculated for the selected quarter, metric and map level; the 5th–95th percentile is used for the colour scale.</div>
+  <div class="legend-note">Fill colour represents the selected metric. Blue â†’ teal â†’ amber â†’ coral means lower â†’ higher values. The range is recalculated for the selected quarter, metric and map level; the 5thâ€“95th percentile is used for the colour scale.</div>
 </div>
 </div>
 <script>
@@ -897,13 +921,7 @@ def _render_sidebar() -> str:
                 unsafe_allow_html=True,
             )
         st.markdown('<div class="sidebar-section-label">WORKSPACE</div>', unsafe_allow_html=True)
-        labels = {
-            "Overview": "⌂  Overview",
-            "Transactions": "↗  Transactions",
-            "Users": "◎  Users",
-            "Merchants": "▦  Merchants",
-            "Data coverage": "▤  Data coverage",
-        }
+        labels = {page_name: page_name for page_name in pages}
         for page_name in pages:
             st.button(
                 labels[page_name],
@@ -937,7 +955,6 @@ def _render_filter_bar(root: Path, page: str) -> tuple[int, int, str, str, bool,
                 state_values.setdefault(norm(value), value.replace("-", " ").title())
     state_options = ["All India"] + sorted(state_values.values())
 
-    st.markdown('<div class="main-filter-heading">DASHBOARD FILTERS</div>', unsafe_allow_html=True)
     if page in METRICS:
         widths = [1.0, 1.35, 1.0, 1.0, 1.0] if page == "Transactions" else [1.0, 1.35, 1.0, 1.0]
     elif page == "Overview":
@@ -994,85 +1011,92 @@ def _render_data_coverage(root: Path, metric: str, y: int, q: int) -> None:
     smap = state_map(root, metric, y, q)
     dmap = district_map(root, metric, y, q)
 
-    st.markdown(f"### Notebook-processed data · Coverage and quality")
-    st.caption("The dashboard reads only the cleaned tables exported by the analysis notebook. Source coverage and quality checks below are also taken from those notebook outputs.")
-    inventory = data_inventory(root)
-    st.dataframe(inventory, use_container_width=True, hide_index=True)
-    st.download_button("Download notebook source inventory (CSV)", inventory.to_csv(index=False).encode("utf-8-sig"),
-                       file_name="phonepe_notebook_source_inventory.csv", mime="text/csv")
+    with st.container(key="page-section-inventory"):
+        st.subheader("Notebook-cleaned data inventory")
+        st.caption("The dashboard reads the cleaned tables exported by the analysis notebook. Quality checks and coverage below come from those same outputs.")
+        inventory = data_inventory(root)
+        st.dataframe(inventory, use_container_width=True, hide_index=True)
+        st.download_button("Download notebook source inventory (CSV)", inventory.to_csv(index=False).encode("utf-8-sig"),
+                           file_name="phonepe_notebook_source_inventory.csv", mime="text/csv")
 
-    all_quarters = sorted(set().union(*(set(quarters_available(root, m)) for m in METRICS)))
-    coverage = quarter_coverage(root, all_quarters)
-    st.subheader("Quarter-by-quarter file coverage")
-    st.dataframe(coverage, use_container_width=True, hide_index=True, height=420)
-    st.download_button("Download notebook quarter coverage (CSV)", coverage.to_csv(index=False).encode("utf-8-sig"),
-                       file_name="phonepe_notebook_quarter_coverage.csv", mime="text/csv")
+    with st.container(key="page-section-quarter-coverage"):
+        all_quarters = sorted(set().union(*(set(quarters_available(root, m)) for m in METRICS)))
+        coverage = quarter_coverage(root, all_quarters)
+        st.subheader("Quarter-by-quarter file coverage")
+        st.dataframe(coverage, use_container_width=True, hide_index=True, height=420)
+        st.download_button("Download notebook quarter coverage (CSV)", coverage.to_csv(index=False).encode("utf-8-sig"),
+                           file_name="phonepe_notebook_quarter_coverage.csv", mime="text/csv")
 
     audit = state_quarter_audit(root)
-    if not audit.empty:
-        st.subheader("State-quarter transaction and TPV reconciliation")
-        status_counts = audit.groupby(["Metric", "Reconciliation status"]).size().rename("State-quarter combinations").reset_index()
-        st.dataframe(status_counts, use_container_width=True, hide_index=True)
-        with st.expander("View detailed state-quarter reconciliation"):
-            st.dataframe(audit, use_container_width=True, hide_index=True, height=380)
-        st.download_button("Download detailed state-quarter audit (CSV)", audit.to_csv(index=False).encode("utf-8-sig"),
-                           file_name="phonepe_state_quarter_availability.csv", mime="text/csv")
+    with st.container(key="page-section-reconciliation"):
+        if not audit.empty:
+            st.subheader("State-quarter transaction and TPV reconciliation")
+            status_counts = audit.groupby(["Metric", "Reconciliation status"]).size().rename("State-quarter combinations").reset_index()
+            st.dataframe(status_counts, use_container_width=True, hide_index=True)
+            with st.expander("View detailed state-quarter reconciliation"):
+                st.dataframe(audit, use_container_width=True, hide_index=True, height=380)
+            st.download_button("Download detailed state-quarter audit (CSV)", audit.to_csv(index=False).encode("utf-8-sig"),
+                               file_name="phonepe_state_quarter_availability.csv", mime="text/csv")
 
-    st.subheader(f"Selected source · {metric} · {label}")
-    st.caption(f"Notebook cleaned-data directory: {root}")
-    st.write("Notebook exports used", ["country_quarterly.csv", "state_quarterly.csv", "district_quarterly.csv", "country_categories.csv", "top_rankings.csv"])
-    st.write("Selected metric files", metric_availability(root, metric, y, q))
-    st.write("National aggregate snapshot", {
-        "count": snap.get("count"), "amount": snap.get("amount"),
-        "amount_source": snap.get("amount_source"), "categories": snap.get("categories", []),
-    })
-    if metric == "Transactions" and snap.get("categories") and not any(c.get("Amount") is not None for c in snap["categories"]):
-        st.info("Category-level payment value is not supplied in the notebook exports. Category counts and shares are available; total payment value comes from the cleaned transaction tables.")
+    with st.container(key="page-section-selected-source"):
+        st.subheader(f"Selected source · {metric} · {label}")
+        st.caption(f"Notebook cleaned-data directory: {root}")
+        st.write("Notebook exports used", ["country_quarterly.csv", "state_quarterly.csv", "district_quarterly.csv", "country_categories.csv", "top_rankings.csv"])
+        st.write("Selected metric files", metric_availability(root, metric, y, q))
+        st.write("National aggregate snapshot", {
+            "count": snap.get("count"), "amount": snap.get("amount"),
+            "amount_source": snap.get("amount_source"), "categories": snap.get("categories", []),
+        })
+        if metric == "Transactions" and snap.get("categories") and not any(c.get("Amount") is not None for c in snap["categories"]):
+            st.info("Category-level payment value is not supplied in the notebook exports. Category counts and shares are available; total payment value comes from the cleaned transaction tables.")
 
-    st.subheader("Cross-section validation · current quarter")
-    validate_rows = []
-    for name, ss in all_snapshots.items():
-        avail = metric_availability(root, name, y, q)
-        validate_rows.append({"Metric": name, "National total available": avail["country_aggregate"],
-                              "State records available": avail["country_map"], "District records available": avail["country_top"],
-                              "National registered / transaction count": ss.get("count"),
-                              "Transaction value (₹)": ss.get("amount") if name == "Transactions" else None})
-    st.dataframe(pd.DataFrame(validate_rows), use_container_width=True, hide_index=True)
+    with st.container(key="page-section-cross-section-validation"):
+        st.subheader("Cross-section validation · current quarter")
+        validate_rows = []
+        for name, ss in all_snapshots.items():
+            avail = metric_availability(root, name, y, q)
+            validate_rows.append({"Metric": name, "National total available": avail["country_aggregate"],
+                                  "State records available": avail["country_map"], "District records available": avail["country_top"],
+                                  "National registered / transaction count": ss.get("count"),
+                                  "Transaction value (₹)": ss.get("amount") if name == "Transactions" else None})
+        st.dataframe(pd.DataFrame(validate_rows), use_container_width=True, hide_index=True)
 
     if metric == "Transactions":
-        state_count = float(smap["count"].sum()) if not smap.empty else 0.0
-        state_amount = float(smap["amount"].sum()) if not smap.empty else 0.0
-        district_count = float(dmap["count"].sum()) if not dmap.empty else 0.0
-        district_amount = float(dmap["amount"].sum()) if not dmap.empty else 0.0
-        st.subheader("Transaction reconciliation")
-        st.dataframe(pd.DataFrame([
-            {"Source": "Country category aggregates", "Transactions": snap["count"], "TPV (₹)": None},
-            {"Source": "Sum of state map rows", "Transactions": state_count, "TPV (₹)": state_amount},
-            {"Source": "Sum of district map rows", "Transactions": district_count, "TPV (₹)": district_amount},
-        ]), use_container_width=True, hide_index=True)
-        if not smap.empty and snap["count"]:
-            diff = abs(state_count - snap["count"]) / snap["count"] * 100
-            st.caption(f"State map transaction-count difference from national cleaned total: {diff:.4f}%.")
-        if snap.get("categories"):
-            cat = pd.DataFrame(snap["categories"])
-            st.subheader("Notebook-cleaned country category rows")
-            st.dataframe(cat, use_container_width=True, hide_index=True)
+        with st.container(key="page-section-transaction-reconciliation"):
+            state_count = float(smap["count"].sum()) if not smap.empty else 0.0
+            state_amount = float(smap["amount"].sum()) if not smap.empty else 0.0
+            district_count = float(dmap["count"].sum()) if not dmap.empty else 0.0
+            district_amount = float(dmap["amount"].sum()) if not dmap.empty else 0.0
+            st.subheader("Transaction reconciliation")
+            st.dataframe(pd.DataFrame([
+                {"Source": "Country category aggregates", "Transactions": snap["count"], "TPV (₹)": None},
+                {"Source": "Sum of state map rows", "Transactions": state_count, "TPV (₹)": state_amount},
+                {"Source": "Sum of district map rows", "Transactions": district_count, "TPV (₹)": district_amount},
+            ]), use_container_width=True, hide_index=True)
+            if not smap.empty and snap["count"]:
+                diff = abs(state_count - snap["count"]) / snap["count"] * 100
+                st.caption(f"State map transaction-count difference from national cleaned total: {diff:.4f}%.")
+            if snap.get("categories"):
+                cat = pd.DataFrame(snap["categories"])
+                st.subheader("Notebook-cleaned country category rows")
+                st.dataframe(cat, use_container_width=True, hide_index=True)
 
-    st.subheader("Cleaned state-level rows")
-    if not smap.empty:
-        clean_state = smap.drop(columns=["state_key"], errors="ignore")
-        st.dataframe(clean_state, use_container_width=True, hide_index=True, height=320)
-        st.download_button("Download state map data (CSV)", clean_state.to_csv(index=False).encode("utf-8-sig"),
-                           file_name=f"phonepe_states_{y}_Q{q}_{metric.lower()}.csv", mime="text/csv")
-    st.subheader("Cleaned district-level rows")
-    if not dmap.empty:
-        clean_district = dmap.drop(columns=["state_key", "district_key"], errors="ignore").sort_values(["state", "district"])
-        st.dataframe(clean_district, use_container_width=True, hide_index=True, height=420)
-        st.download_button("Download all notebook-cleaned district data (CSV)", clean_district.to_csv(index=False).encode("utf-8-sig"),
-                           file_name=f"phonepe_districts_{y}_Q{q}_{metric.lower()}.csv", mime="text/csv")
-        st.subheader("District records by state")
-        by_state = dmap.groupby("state", as_index=False).agg(district_rows=("district", "count"), unique_districts=("district_key", "nunique"))
-        st.dataframe(by_state.sort_values("state"), use_container_width=True, hide_index=True)
+    with st.container(key="page-section-geographic-data"):
+        st.subheader("Cleaned state-level rows")
+        if not smap.empty:
+            clean_state = smap.drop(columns=["state_key"], errors="ignore")
+            st.dataframe(clean_state, use_container_width=True, hide_index=True, height=320)
+            st.download_button("Download state map data (CSV)", clean_state.to_csv(index=False).encode("utf-8-sig"),
+                               file_name=f"phonepe_states_{y}_Q{q}_{metric.lower()}.csv", mime="text/csv")
+        st.subheader("Cleaned district-level rows")
+        if not dmap.empty:
+            clean_district = dmap.drop(columns=["state_key", "district_key"], errors="ignore").sort_values(["state", "district"])
+            st.dataframe(clean_district, use_container_width=True, hide_index=True, height=420)
+            st.download_button("Download all notebook-cleaned district data (CSV)", clean_district.to_csv(index=False).encode("utf-8-sig"),
+                               file_name=f"phonepe_districts_{y}_Q{q}_{metric.lower()}.csv", mime="text/csv")
+            st.subheader("District records by state")
+            by_state = dmap.groupby("state", as_index=False).agg(district_rows=("district", "count"), unique_districts=("district_key", "nunique"))
+            st.dataframe(by_state.sort_values("state"), use_container_width=True, hide_index=True)
 
 
 def _render_overview_map(root: Path, metric: str, y: int, q: int,
@@ -1144,77 +1168,310 @@ def _render_overview(root: Path, y: int, q: int, selected_state: str,
     label = f"Q{q} {y}"
     all_data = country_overview_all(root, y, q)
     tx, users, merchants = all_data["Transactions"], all_data["Users"], all_data["Merchants"]
-    st.markdown(f"### India overview · {label}")
-    cards = st.columns(5)
-    cards[0].metric("All transactions", fmt_count(tx["count"]) if tx.get("count") is not None else "—")
-    cards[1].metric("Total payment value", fmt_payment_value(tx.get("amount")) if tx.get("amount_source") != "unavailable" else "—")
+    history = load_clean_table(str(root), "country_quarterly.csv").copy()
+    history["period"] = history["period"].astype(str)
+    history["_order"] = pd.to_numeric(history["period_index"], errors="coerce")
+    history = history.sort_values("_order").reset_index(drop=True)
+    period = _period_key(y, q)
+    selected_rows = history.index[history["period"] == period].tolist()
+    current = history.iloc[selected_rows[-1]] if selected_rows else None
+    visible_history = history.iloc[:selected_rows[-1] + 1].copy() if selected_rows else history.copy()
+
+    def period_change(column: str, reference: pd.Series | None) -> float | None:
+        if current is None or reference is None:
+            return None
+        value = num(current.get(column))
+        base = num(reference.get(column))
+        return (value / base - 1) if base else None
+
+    previous_quarter = history.iloc[selected_rows[-1] - 1] if selected_rows and selected_rows[-1] > 0 else None
+    prior_year_key = _period_key(y - 1, q)
+    prior_year_rows = history[history["period"] == prior_year_key]
+    prior_year = prior_year_rows.iloc[-1] if not prior_year_rows.empty else None
+
+    def delta_label(column: str) -> str | None:
+        change = period_change(column, prior_year)
+        return f"{change:+.1%} YoY" if change is not None else None
+
+    state_tx = state_map(root, "Transactions", y, q)
+    district_tx = district_map(root, "Transactions", y, q)
+    state_key = norm(selected_state) if selected_state != "All India" else None
+    district_focus = district_tx[district_tx["state_key"] == state_key] if state_key and not district_tx.empty else district_tx
+    district_total = float(district_focus["count"].sum()) if not district_focus.empty else 0.0
+    top_state_tx = state_tx.sort_values("count", ascending=False).head(1)
+    top_state_tpv = state_tx.sort_values("amount", ascending=False).head(1)
+    top_district = district_focus.sort_values("count", ascending=False).head(1)
+    top5_tpv_share = (state_tx.nlargest(5, "amount")["amount"].sum() / state_tx["amount"].sum()) if not state_tx.empty and state_tx["amount"].sum() else None
+    top10_district_share = (district_focus.nlargest(10, "count")["count"].sum() / district_total) if district_total else None
+
+    categories = pd.DataFrame(tx.get("categories", []))
+    if not categories.empty and "Transactions" in categories:
+        category_total = float(pd.to_numeric(categories["Transactions"], errors="coerce").fillna(0).sum())
+        categories["Transactions"] = pd.to_numeric(categories["Transactions"], errors="coerce").fillna(0)
+        categories["Share"] = categories["Transactions"] / category_total if category_total else 0.0
+        categories = categories.sort_values("Transactions", ascending=False)
+        category_leader = categories.iloc[0]
+    else:
+        category_total = 0.0
+        category_leader = None
+
+    with st.container(key="overview-confidence"):
+        st.markdown("### Measurement confidence")
+        st.write("Year over year compares the same quarter a year earlier. Registered user and merchant values are cumulative snapshots, not active account counts.")
+        quality = load_clean_table(str(root), "quality_checks.csv")
+        quality_pass = int((quality["status"].astype(str).str.upper() == "PASS").sum()) if not quality.empty else 0
+        valid_json = quality[quality["check"].astype(str) == "Valid JSON files"] if not quality.empty else pd.DataFrame()
+        source_count = num(valid_json.iloc[0]["observed"]) if not valid_json.empty else None
+        source_periods = len(history)
+        st.caption(f"Selected period coverage: {source_periods} national quarters through {history.iloc[-1]['period']} · {state_tx['state_key'].nunique() if not state_tx.empty else 0} state/UT rows · {len(district_tx):,} district rows in the selected quarter · {fmt_count(source_count) if source_count is not None else 'Source-file count unavailable'} · {quality_pass}/{len(quality)} quality checks passed.")
+
     atv = tx["amount"] / tx["count"] if tx.get("amount") is not None and tx.get("count", 0) else None
-    cards[2].metric("Average transaction value", fmt_average_ticket(atv))
-    cards[3].metric("Registered users", fmt_count(users["count"]) if users.get("count") is not None else "—")
-    cards[4].metric("Registered merchants", fmt_count(merchants["count"]) if merchants.get("count") is not None else "—")
-    st.caption("Metrics are read from the notebook-cleaned tables. Registered merchant counts are cumulative; category-level TPV is not inferred.")
+    with st.container(key="overview-scope-summary"):
+        st.subheader("Selected scope summary")
+        cards = st.columns(5, gap="small")
+        cards[0].metric("Transactions", fmt_count(tx.get("count")), delta=delta_label("transaction_count"))
+        cards[1].metric("Total payment value", fmt_payment_value(tx.get("amount")), delta=delta_label("transaction_amount_inr"))
+        cards[2].metric("Average ticket", fmt_average_ticket(atv), delta=delta_label("average_ticket_value_inr"))
+        cards[3].metric("Registered users", fmt_count(users.get("count")), delta=delta_label("registered_users"))
+        cards[4].metric("Registered merchants", fmt_count(merchants.get("count")), delta=delta_label("registered_merchants"))
+        st.caption("Average ticket is total payment value divided by transaction count.")
+
+    with st.container(key="overview-section-business-signals"):
+        st.subheader("Business signals")
+        signal_cols = st.columns(3, gap="large")
+        tx_yoy = period_change("transaction_count", prior_year)
+        tpv_yoy = period_change("transaction_amount_inr", prior_year)
+        atv_yoy = period_change("average_ticket_value_inr", prior_year)
+        with signal_cols[0]:
+            st.markdown("**Volume and value**")
+            if tx_yoy is not None and tpv_yoy is not None and atv_yoy is not None:
+                st.write(f"Transaction volume is **{tx_yoy:+.1%}** YoY; TPV is **{tpv_yoy:+.1%}**. Average ticket is **{atv_yoy:+.1%}**, indicating that volume and value are moving at different rates.")
+            else:
+                st.write("A same-quarter prior-year comparison is unavailable for this selection.")
+        with signal_cols[1]:
+            st.markdown("**Payment mix**")
+            if category_leader is not None:
+                st.write(f"**{category_leader['Category']}** is the largest reported category at **{category_leader['Share']:.1%}** of categorized transactions. Category-level TPV is not inferred when the source does not report it.")
+            else:
+                st.write("No category breakdown is available for this selection.")
+        with signal_cols[2]:
+            st.markdown("**Geographic concentration**")
+            if not top_state_tx.empty and not top_district.empty:
+                state_name = str(top_state_tx.iloc[0]["state"]).replace("-", " ").title()
+                tpv_state_name = str(top_state_tpv.iloc[0]["state"]).replace("-", " ").title() if not top_state_tpv.empty else state_name
+                district_name = str(top_district.iloc[0]["district"]).replace("-", " ").title()
+                scope_label = selected_state if selected_state != "All India" else "India"
+                state_text = f"{state_name} leads transaction volume and {tpv_state_name} leads TPV; the five largest states contribute {top5_tpv_share:.1%} of state TPV. " if top5_tpv_share is not None else ""
+                district_share_text = f"The top 10 districts contribute {top10_district_share:.1%} of the reported total in {scope_label}." if top10_district_share is not None else ""
+                st.write(state_text + f"{district_name} leads district volume for {scope_label}. " + district_share_text)
+            else:
+                st.write("State or district transaction records are not available for this selection.")
 
     if selected_state != "All India":
-        st.subheader(f"State snapshot · {selected_state}")
-        state_metric_rows = {}
-        for metric_name in METRICS:
-            sm = state_map(root, metric_name, y, q)
-            if not sm.empty:
-                match = sm[sm.state_key == norm(selected_state)]
+        with st.container(key="overview-section-state-snapshot"):
+            st.subheader(f"State snapshot · {selected_state}")
+            state_metric_rows = {}
+            for metric_name in METRICS:
+                sm = state_map(root, metric_name, y, q)
+                match = sm[sm.state_key == state_key] if not sm.empty else pd.DataFrame()
                 state_metric_rows[metric_name] = match.iloc[0].to_dict() if not match.empty else None
-            else:
-                state_metric_rows[metric_name] = None
-        row = st.columns(5)
-        txrow = state_metric_rows.get("Transactions")
-        urow = state_metric_rows.get("Users")
-        mrow = state_metric_rows.get("Merchants")
-        row[0].metric("Transactions", fmt_count(txrow.get("count")) if txrow else "—")
-        row[1].metric("Payment value", fmt_payment_value(txrow.get("amount")) if txrow else "—")
-        state_atv = txrow.get("amount") / txrow.get("count") if txrow and txrow.get("count", 0) else None
-        row[2].metric("Average transaction value", fmt_average_ticket(state_atv))
-        row[3].metric("Registered users", fmt_count(urow.get("count")) if urow else "—")
-        row[4].metric("Registered merchants", fmt_count(mrow.get("count")) if mrow else "—")
+            row = st.columns(5, gap="small")
+            txrow, urow, mrow = state_metric_rows.get("Transactions"), state_metric_rows.get("Users"), state_metric_rows.get("Merchants")
+            state_atv = txrow.get("amount") / txrow.get("count") if txrow and txrow.get("count", 0) else None
+            row[0].metric("Transactions", fmt_count(txrow.get("count")) if txrow else "—")
+            row[1].metric("Payment value", fmt_payment_value(txrow.get("amount")) if txrow else "—")
+            row[2].metric("Average ticket", fmt_average_ticket(state_atv))
+            row[3].metric("Registered users", fmt_count(urow.get("count")) if urow else "—")
+            row[4].metric("Registered merchants", fmt_count(mrow.get("count")) if mrow else "—")
+            state_share = (txrow.get("count", 0) / tx.get("count", 1)) if txrow and tx.get("count") else 0
+            st.info(f"**KEY TAKEAWAY**\n\n{selected_state} accounts for {state_share:.1%} of reported national transactions in {label}. Registration totals are cumulative snapshots.")
 
-
-    st.subheader("Explore a metric")
-    nav_cols = st.columns(3, gap="large")
-    metric_cards = [
-        ("Transactions", "Volume, value and category mix", "transactions"),
-        ("Users", "Registered users and geographic distribution", "users"),
-        ("Merchants", "Registered merchant footprint", "merchants"),
-    ]
-    for col, (metric_name, note, card_key) in zip(nav_cols, metric_cards):
-        with col:
-            with st.container(key=f"overview-card-{card_key}"):
-                st.button(
-                    f"**{metric_name}**\n\n{note}",
-                    key=f"overview_open_{card_key}",
-                    use_container_width=True,
-                    on_click=_set_page,
-                    args=(metric_name,),
-                )
-
-    _render_overview_map(root, map_metric, y, q, selected_state, map_level)
-
-    st.subheader("Quarterly overview")
-    trend_cols = st.columns(3)
-    for col, metric_name in zip(trend_cols, ["Transactions", "Users", "Merchants"]):
-        metric_quarters = quarters_available(root, metric_name)
-        points = []
-        for yy, qq in metric_quarters:
-            ss = country_snapshot(root, metric_name, yy, qq)
-            val = ss.get("count")
-            if val is not None:
-                points.append({"Quarter": f"Q{qq} {yy}", "Value": val})
-        with col:
-            st.markdown(f"**{metric_name}**")
-            if points:
-                fig = px.line(pd.DataFrame(points), x="Quarter", y="Value", markers=True, template="plotly_dark")
-                fig.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff",
-                                  height=260, margin=dict(l=8, r=8, t=8, b=8), xaxis_title="", yaxis_title="")
+    with st.container(key="overview-section-trends"):
+        st.subheader("Performance over time")
+        trend_cols = st.columns(2, gap="large")
+        chart_history = visible_history.copy()
+        chart_history["Quarter"] = chart_history["period"].str[-1].map(lambda value: f"Q{value}") + " " + chart_history["period"].str[:4]
+        chart_history["Transactions (bn)"] = pd.to_numeric(chart_history["transaction_count"], errors="coerce") / 1e9
+        chart_history["TPV (₹ lakh crore)"] = pd.to_numeric(chart_history["transaction_amount_inr"], errors="coerce") / 1e12
+        with trend_cols[0]:
+            with st.container(key="overview-chart-transactions"):
+                st.markdown("**Transaction volume**")
+                fig = px.line(chart_history, x="Quarter", y="Transactions (bn)", markers=True, template="plotly_dark")
+                fig.update_traces(line_color="#A77AFF", hovertemplate="%{x}<br>Transactions: %{y:.2f} bn<extra></extra>")
+                fig.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff", height=320,
+                                  margin=dict(l=8, r=12, t=12, b=8), xaxis_title="", yaxis_title="Billions")
+                fig.update_xaxes(gridcolor="#32253f", tickangle=-35)
+                fig.update_yaxes(gridcolor="#32253f", tickformat=".0f")
                 st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+                qoq_tx = period_change("transaction_count", previous_quarter)
+                yoy_text = f"{tx_yoy:+.1%} YoY" if tx_yoy is not None else "YoY comparison unavailable"
+                qoq_text = f"{qoq_tx:+.1%} QoQ" if qoq_tx is not None else "QoQ comparison unavailable"
+                st.info(f"**KEY TAKEAWAY**\n\n{label} reached {fmt_count(tx.get('count'))} transactions ({yoy_text}; {qoq_text}). The time series shows sustained expansion; early-period growth rates should be read against a much smaller base.")
+        with trend_cols[1]:
+            with st.container(key="overview-chart-tpv"):
+                st.markdown("**Total payment value (TPV)**")
+                fig = px.line(chart_history, x="Quarter", y="TPV (₹ lakh crore)", markers=True, template="plotly_dark")
+                fig.update_traces(line_color="#42B7C4", hovertemplate="%{x}<br>TPV: ₹%{y:.2f} lakh crore<extra></extra>")
+                fig.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff", height=320,
+                                  margin=dict(l=8, r=12, t=12, b=8), xaxis_title="", yaxis_title="₹ lakh crore")
+                fig.update_xaxes(gridcolor="#32253f", tickangle=-35)
+                fig.update_yaxes(gridcolor="#32253f", tickformat=".0f")
+                st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+                divergence = (tx_yoy - tpv_yoy) if tx_yoy is not None and tpv_yoy is not None else None
+                divergence_text = f"Transaction growth outpaced TPV growth by {divergence * 100:.1f} percentage points" if divergence is not None else "Compare TPV with the transaction trend when a prior-year period is available"
+                st.info(f"**KEY TAKEAWAY**\n\nTPV reached {fmt_payment_value(tx.get('amount'))} ({f'{tpv_yoy:+.1%} YoY' if tpv_yoy is not None else 'YoY comparison unavailable'}). {divergence_text}. TPV is payment value, not revenue.")
+
+    with st.container(key="overview-section-mix"):
+        st.subheader("Transaction and geographic leaders")
+        ranking_cols = st.columns(2, gap="large")
+        with ranking_cols[0]:
+            with st.container(key="overview-chart-category-mix"):
+                st.markdown("**Reported category mix**")
+                if not categories.empty and category_total:
+                    fig = px.bar(categories.sort_values("Transactions", ascending=True), x="Transactions", y="Category",
+                                 orientation="h", template="plotly_dark", color="Category",
+                                 color_discrete_map={"Business": "#A77AFF", "P2P": "#42B7C4", "Utilities": "#27CFA0"})
+                    fig.update_traces(hovertemplate="%{y}<br>%{x:,.0f} transactions<extra></extra>")
+                    fig.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff", height=300,
+                                      margin=dict(l=8, r=12, t=8, b=8), xaxis_title="Transactions", yaxis_title="", showlegend=False)
+                    fig.update_xaxes(gridcolor="#32253f", tickformat="~s")
+                    st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+                    mix_text = ", ".join(f"{r['Category']} {r['Share']:.1%}" for _, r in categories.iterrows())
+                    st.info(f"**KEY TAKEAWAY**\n\nCategory counts total {fmt_count(category_total)} for {label}. Mix: {mix_text}. Category TPV is not reported separately.")
+                else:
+                    st.info("Category detail is not available for this period.")
+
+        with ranking_cols[1]:
+            with st.container(key="overview-chart-top-states"):
+                st.markdown("**Top states by transaction volume**")
+                if not state_tx.empty:
+                    top_states = state_tx.nlargest(10, "count").copy()
+                    top_states["Label"] = top_states["state"].astype(str).str.replace("-", " ", regex=False).str.title()
+                    top_states["Transactions (bn)"] = top_states["count"] / 1e9
+                    top_states = top_states.sort_values("Transactions (bn)", ascending=True)
+                    fig = px.bar(top_states, x="Transactions (bn)", y="Label", orientation="h", template="plotly_dark",
+                                 color_discrete_sequence=["#42B7C4"])
+                    fig.update_traces(hovertemplate="%{y}<br>%{x:.2f} billion transactions<extra></extra>")
+                    fig.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff", height=300,
+                                      margin=dict(l=8, r=12, t=8, b=8), xaxis_title="Transactions (billions)", yaxis_title="", showlegend=False)
+                    fig.update_xaxes(gridcolor="#32253f")
+                    fig.update_yaxes(gridcolor="#32253f")
+                    st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+                    leader = state_tx.sort_values("count", ascending=False).iloc[0]
+                    leader_share = leader["count"] / state_tx["count"].sum() if state_tx["count"].sum() else 0
+                    st.info(f"**KEY TAKEAWAY**\n\n{str(leader['state']).replace('-', ' ').title()} leads with {fmt_count(leader['count'])} transactions ({leader_share:.1%} of state-recorded volume). The top five states contribute {top5_tpv_share:.1%} of state TPV.")
+                else:
+                    st.info("State transaction records are not available for this period.")
+
+        district_cols = st.columns(2, gap="large")
+        with district_cols[0]:
+            with st.container(key="overview-chart-top-districts"):
+                focus_label = selected_state if selected_state != "All India" else "India"
+                st.markdown(f"**Top districts by transaction volume · {focus_label}**")
+                if not district_focus.empty:
+                    top_districts = district_focus.nlargest(10, "count").copy()
+                    top_districts["Label"] = top_districts["district"].astype(str).str.replace("-", " ", regex=False).str.title()
+                    top_districts["Transactions (m)"] = top_districts["count"] / 1e6
+                    top_districts = top_districts.sort_values("Transactions (m)", ascending=True)
+                    fig = px.bar(top_districts, x="Transactions (m)", y="Label", orientation="h", template="plotly_dark",
+                                 color_discrete_sequence=["#A77AFF"])
+                    fig.update_traces(hovertemplate="%{y}<br>%{x:.1f} million transactions<extra></extra>")
+                    fig.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff", height=340,
+                                      margin=dict(l=8, r=12, t=8, b=8), xaxis_title="Transactions (millions)", yaxis_title="", showlegend=False)
+                    fig.update_xaxes(gridcolor="#32253f")
+                    fig.update_yaxes(gridcolor="#32253f")
+                    st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+                    leader = district_focus.sort_values("count", ascending=False).iloc[0]
+                    st.info(f"**KEY TAKEAWAY**\n\n{str(leader['district']).replace('-', ' ').title()} leads {focus_label} with {fmt_count(leader['count'])} transactions. The top 10 districts represent {top10_district_share:.1%} of the reported district total in this view.")
+                else:
+                    st.info("District transaction records are not available for this selection.")
+
+        with district_cols[1]:
+            with st.container(key="overview-chart-tpv-concentration"):
+                st.markdown("**State TPV concentration**")
+                if not state_tx.empty and state_tx["amount"].sum():
+                    concentration = state_tx.sort_values("amount", ascending=False).copy()
+                    concentration["Rank"] = range(1, len(concentration) + 1)
+                    concentration["Cumulative TPV share (%)"] = concentration["amount"].cumsum() / concentration["amount"].sum() * 100
+                    fig = px.line(concentration, x="Rank", y="Cumulative TPV share (%)", markers=True, template="plotly_dark")
+                    fig.add_hline(y=80, line_dash="dash", line_color="#F0B65A", annotation_text="80% reference")
+                    fig.update_traces(line_color="#27CFA0", hovertemplate="Top %{x} states<br>Cumulative TPV: %{y:.1f}%<extra></extra>")
+                    fig.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff", height=340,
+                                      margin=dict(l=8, r=12, t=8, b=8), xaxis_title="States / UTs, ranked by TPV", yaxis_title="Cumulative share (%)")
+                    fig.update_xaxes(gridcolor="#32253f", dtick=5)
+                    fig.update_yaxes(gridcolor="#32253f", range=[0, 103])
+                    st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+                    states_to_80 = int((concentration["Cumulative TPV share (%)"] < 80).sum() + 1)
+                    st.info(f"**KEY TAKEAWAY**\n\nThe top five states contribute {top5_tpv_share:.1%} of TPV; {states_to_80} state/UTs account for at least 80%. Concentration describes distribution, not its cause.")
+                else:
+                    st.info("State TPV detail is not available for this period.")
+
+    with st.container(key="overview-section-footprint"):
+        st.subheader("Reported registered footprint")
+        footprint_cols = st.columns(2, gap="large")
+        for col, metric_name, value_col, series_label, color, snapshot in [
+            (footprint_cols[0], "Registered users", "registered_users", "Users (m)", "#42B7C4", users),
+            (footprint_cols[1], "Registered merchants", "registered_merchants", "Merchants (m)", "#27CFA0", merchants),
+        ]:
+            with col:
+                with st.container(key=f"overview-chart-{metric_name.lower().replace(' ', '-')}"):
+                    st.markdown(f"**{metric_name}**")
+                    series = chart_history[["Quarter", value_col]].copy()
+                    series[series_label] = pd.to_numeric(series[value_col], errors="coerce") / 1e6
+                    fig = px.line(series, x="Quarter", y=series_label, markers=True, template="plotly_dark")
+                    fig.update_traces(line_color=color, hovertemplate=f"%{{x}}<br>{metric_name}: %{{y:.1f}} million<extra></extra>")
+                    fig.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff", height=300,
+                                      margin=dict(l=8, r=12, t=8, b=8), xaxis_title="", yaxis_title="Millions")
+                    fig.update_xaxes(gridcolor="#32253f", tickangle=-35)
+                    fig.update_yaxes(gridcolor="#32253f")
+                    st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+                    growth = period_change(value_col, prior_year)
+                    growth_note = f"{growth:+.1%} YoY" if growth is not None else "YoY comparison unavailable"
+                    st.info(f"**KEY TAKEAWAY**\n\n{fmt_count(snapshot.get('count'))} {metric_name.lower()} are reported in {label} ({growth_note}). These are cumulative registrations, not active or newly added accounts.")
+
+    with st.container(key="overview-section-map"):
+        with st.container(key="overview-chart-geographic-map"):
+            st.subheader("Geographic distribution")
+            _render_overview_map(root, map_metric, y, q, selected_state, map_level)
+            if map_level == "States" and not state_map(root, map_metric, y, q).empty:
+                map_frame = state_map(root, map_metric, y, q)
+                map_leader = map_frame.sort_values("count", ascending=False).iloc[0]
+                map_name = str(map_leader["state"]).replace("-", " ").title()
+                map_value = fmt_count(map_leader["count"])
+                map_insight = f"{map_name} has the largest reported {map_metric.lower()} total at {map_value} in {label}."
+            elif map_level == "Districts" and not district_map(root, map_metric, y, q).empty:
+                map_frame = district_map(root, map_metric, y, q)
+                if state_key:
+                    map_frame = map_frame[map_frame["state_key"] == state_key]
+                if map_frame.empty:
+                    map_insight = f"No district rows are available for {selected_state} in {label}."
+                else:
+                    map_leader = map_frame.sort_values("count", ascending=False).iloc[0]
+                    map_name = str(map_leader["district"]).replace("-", " ").title()
+                    map_insight = f"{map_name} leads reported {map_metric.lower()} volume in this map view at {fmt_count(map_leader['count'])}."
             else:
-                st.caption("No quarterly country series is available.")
+                map_insight = "Map geometry and cleaned geographic records are shown together; unmatched areas remain available in the accompanying data tables."
+            if map_metric in ("Users", "Merchants"):
+                map_insight += " Registered totals are cumulative snapshots."
+            st.info(f"**KEY TAKEAWAY**\n\n{map_insight}")
+
+    with st.expander("Open a detailed metric view"):
+        nav_cols = st.columns(3, gap="large")
+        metric_cards = [
+            ("Transactions", "Volume, value and category mix", "transactions"),
+            ("Users", "Registered users and geographic distribution", "users"),
+            ("Merchants", "Registered merchant footprint", "merchants"),
+        ]
+        for col, (metric_name, note, card_key) in zip(nav_cols, metric_cards):
+            with col:
+                with st.container(key=f"overview-card-{card_key}"):
+                    st.button(
+                        f"**{metric_name}**\n\n{note}",
+                        key=f"overview_open_{card_key}",
+                        use_container_width=True,
+                        on_click=_set_page,
+                        args=(metric_name,),
+                    )
 
 
 def _render_user_merchant_analytics_v16(
@@ -1247,41 +1504,44 @@ def _render_user_merchant_analytics_v16(
         district_chart["Label"] = district_chart["district"].astype(str).str.replace("-", " ", regex=False).str.title()
         district_chart = district_chart[district_chart["Value"] > 0].sort_values("Value", ascending=False)
 
-    st.subheader(f"Geographic distribution · {value_label.lower()}")
-    bar_left, bar_right = st.columns(2, gap="large")
-    with bar_left:
-        st.markdown(f"**Top 15 states · {value_label}**")
-        if not state_chart.empty:
-            chart = state_chart.head(15).sort_values("Value", ascending=True)
-            fig = px.bar(chart, x="Value", y="Label", orientation="h", template="plotly_dark",
-                         color_discrete_sequence=[chart_colour])
-            fig.update_traces(hovertemplate=f"%{{y}}<br>{value_label}: %{{x:,.0f}}<extra></extra>")
-            fig.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff",
-                              height=350, margin=dict(l=8, r=12, t=8, b=8), xaxis_title=value_label,
-                              yaxis_title="", showlegend=False)
-            fig.update_xaxes(tickformat="~s", gridcolor="#32253f", zeroline=False)
-            fig.update_yaxes(gridcolor="#32253f", categoryorder="array", categoryarray=chart["Label"].tolist())
-            st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
-        else:
-            st.info("No state-level map records are published for this selection.")
+    with st.container(key="page-section-geographic-distribution"):
+        st.subheader(f"Geographic distribution · {value_label.lower()}")
+        bar_left, bar_right = st.columns(2, gap="large")
+        with bar_left:
+            with st.container(key="page-chart-state-leaders"):
+                st.markdown(f"**Top 15 states · {value_label}**")
+                if not state_chart.empty:
+                    chart = state_chart.head(15).sort_values("Value", ascending=True)
+                    fig = px.bar(chart, x="Value", y="Label", orientation="h", template="plotly_dark",
+                                 color_discrete_sequence=[chart_colour])
+                    fig.update_traces(hovertemplate=f"%{{y}}<br>{value_label}: %{{x:,.0f}}<extra></extra>")
+                    fig.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff",
+                                      height=350, margin=dict(l=8, r=12, t=8, b=8), xaxis_title=value_label,
+                                      yaxis_title="", showlegend=False)
+                    fig.update_xaxes(tickformat="~s", gridcolor="#32253f", zeroline=False)
+                    fig.update_yaxes(gridcolor="#32253f", categoryorder="array", categoryarray=chart["Label"].tolist())
+                    st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+                else:
+                    st.info("No state-level map records are published for this selection.")
 
-    with bar_right:
-        district_heading = (f"Top 15 districts · {selected_state}" if selected_state != "All India"
-                            else "Top 15 districts · India")
-        st.markdown(f"**{district_heading} · {value_label}**")
-        if not district_chart.empty:
-            chart = district_chart.head(15).sort_values("Value", ascending=True)
-            fig = px.bar(chart, x="Value", y="Label", orientation="h", template="plotly_dark",
-                         color_discrete_sequence=["#A77AFF"])
-            fig.update_traces(hovertemplate=f"%{{y}}<br>{value_label}: %{{x:,.0f}}<extra></extra>")
-            fig.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff",
-                              height=350, margin=dict(l=8, r=12, t=8, b=8), xaxis_title=value_label,
-                              yaxis_title="", showlegend=False)
-            fig.update_xaxes(tickformat="~s", gridcolor="#32253f", zeroline=False)
-            fig.update_yaxes(gridcolor="#32253f", categoryorder="array", categoryarray=chart["Label"].tolist())
-            st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
-        else:
-            st.info("No district-level map records are published for this selection.")
+        with bar_right:
+            with st.container(key="page-chart-district-leaders"):
+                district_heading = (f"Top 15 districts · {selected_state}" if selected_state != "All India"
+                                    else "Top 15 districts · India")
+                st.markdown(f"**{district_heading} · {value_label}**")
+                if not district_chart.empty:
+                    chart = district_chart.head(15).sort_values("Value", ascending=True)
+                    fig = px.bar(chart, x="Value", y="Label", orientation="h", template="plotly_dark",
+                                 color_discrete_sequence=["#A77AFF"])
+                    fig.update_traces(hovertemplate=f"%{{y}}<br>{value_label}: %{{x:,.0f}}<extra></extra>")
+                    fig.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff",
+                                      height=350, margin=dict(l=8, r=12, t=8, b=8), xaxis_title=value_label,
+                                      yaxis_title="", showlegend=False)
+                    fig.update_xaxes(tickformat="~s", gridcolor="#32253f", zeroline=False)
+                    fig.update_yaxes(gridcolor="#32253f", categoryorder="array", categoryarray=chart["Label"].tolist())
+                    st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+                else:
+                    st.info("No district-level map records are published for this selection.")
 
     share_source = state_chart.copy() if selected_state == "All India" else district_chart.copy()
     share_scope = "state map rows" if selected_state == "All India" else f"district map rows in {selected_state}"
@@ -1291,38 +1551,40 @@ def _render_user_merchant_analytics_v16(
         top = top.head(10).copy()
         top["Formatted value"] = top["Value"].map(fmt_count)
 
-    st.divider()
-    share_col, ranking_col = st.columns([1, 1.05], gap="large")
-    with share_col:
-        st.markdown(f"**Geographic share · top 8 and other ({share_scope})**")
-        if not share_source.empty:
-            share_top = share_source.sort_values("Value", ascending=False).head(8)[["Label", "Value"]].copy()
-            remaining = float(share_source["Value"].sum() - share_top["Value"].sum())
-            if remaining > 0:
-                share_top.loc[len(share_top)] = ["Other", remaining]
-            pie = px.pie(share_top, names="Label", values="Value", hole=0.58, template="plotly_dark",
-                         color_discrete_sequence=["#3E5B8B", "#41A5BE", "#58B8A7", "#A4B37A",
-                                                  "#F0B65A", "#EE7C52", "#D95757", "#A77AFF", "#59436F"])
-            pie.update_traces(textposition="inside", textinfo="percent",
-                              hovertemplate=f"%{{label}}<br>{value_label}: %{{value:,.0f}}<br>Share: %{{percent}}<extra></extra>")
-            pie.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff",
-                              height=350, margin=dict(l=8, r=8, t=8, b=8), legend_title_text="",
-                              legend=dict(orientation="h", yanchor="bottom", y=-0.10, xanchor="center", x=0.5))
-            st.plotly_chart(pie, use_container_width=True, config={"displayModeBar": False})
-        else:
-            st.info("No geographic-share values are available for this selection.")
+    with st.container(key="page-section-share-and-ranking"):
+        share_col, ranking_col = st.columns([1, 1.05], gap="large")
+        with share_col:
+            with st.container(key="page-chart-share"):
+                st.markdown(f"**Geographic share · top 8 and other ({share_scope})**")
+                if not share_source.empty:
+                    share_top = share_source.sort_values("Value", ascending=False).head(8)[["Label", "Value"]].copy()
+                    remaining = float(share_source["Value"].sum() - share_top["Value"].sum())
+                    if remaining > 0:
+                        share_top.loc[len(share_top)] = ["Other", remaining]
+                    pie = px.pie(share_top, names="Label", values="Value", hole=0.58, template="plotly_dark",
+                                 color_discrete_sequence=["#3E5B8B", "#41A5BE", "#58B8A7", "#A4B37A",
+                                                          "#F0B65A", "#EE7C52", "#D95757", "#A77AFF", "#59436F"])
+                    pie.update_traces(textposition="inside", textinfo="percent",
+                                      hovertemplate=f"%{{label}}<br>{value_label}: %{{value:,.0f}}<br>Share: %{{percent}}<extra></extra>")
+                    pie.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff",
+                                      height=350, margin=dict(l=8, r=8, t=8, b=8), legend_title_text="",
+                                      legend=dict(orientation="h", yanchor="bottom", y=-0.10, xanchor="center", x=0.5))
+                    st.plotly_chart(pie, use_container_width=True, config={"displayModeBar": False})
+                else:
+                    st.info("No geographic-share values are available for this selection.")
 
-    with ranking_col:
-        st.markdown(f"**Top 10 · {ranking_level}**")
-        if not top.empty:
-            st.dataframe(top[["Name", "Formatted value"]], use_container_width=True,
-                         hide_index=True, height=350)
-            st.download_button("Download top ranking (CSV)",
-                               top[["Name", "Value"]].to_csv(index=False).encode("utf-8-sig"),
-                               file_name=f"phonepe_top_{ranking_level.lower()}_{y}_Q{q}_{metric.lower()}.csv",
-                               mime="text/csv", key=f"download_top_{metric.lower()}_{y}_{q}")
-        else:
-            st.info("No top-ranking rows were found for this metric and quarter.")
+        with ranking_col:
+            with st.container(key="page-chart-ranking"):
+                st.markdown(f"**Top 10 · {ranking_level}**")
+                if not top.empty:
+                    st.dataframe(top[["Name", "Formatted value"]], use_container_width=True,
+                                 hide_index=True, height=350)
+                    st.download_button("Download top ranking (CSV)",
+                                       top[["Name", "Value"]].to_csv(index=False).encode("utf-8-sig"),
+                                       file_name=f"phonepe_top_{ranking_level.lower()}_{y}_Q{q}_{metric.lower()}.csv",
+                                       mime="text/csv", key=f"download_top_{metric.lower()}_{y}_{q}")
+                else:
+                    st.info("No top-ranking rows were found for this metric and quarter.")
 
     if metric == "Merchants":
         st.caption("Merchant counts are cumulative life-to-date snapshots for each quarter, not new merchant additions during that quarter.")
@@ -1344,186 +1606,212 @@ def _render_metric_page(root: Path, metric: str, y: int, q: int, selected_state:
              "Registered users" if metric == "Users" else "Registered merchants")
     fmt = fmt_inr if metric == "Transactions" and amount_mode else fmt_count
 
-    st.markdown(f"### {metric} · {label}")
-    if metric == "Transactions":
-        atv = snap["amount"] / snap["count"] if snap.get("amount") is not None and snap.get("count", 0) else None
-        k = st.columns(3)
-        k[0].metric("All transactions", fmt_count(snap["count"]))
-        k[1].metric("Total payment value", fmt_payment_value(snap.get("amount")))
-        k[2].metric("Average transaction value", fmt_average_ticket(atv))
-        if not any(c.get("Amount") is not None for c in snap.get("categories", [])):
-            st.caption("Category-level TPV is not provided by the source. Total TPV comes from the cleaned notebook tables.")
-    elif metric == "Users":
-        k = st.columns(3)
-        k[0].metric("Registered users", fmt_count(snap["count"]))
-        k[1].metric("States with map records", f"{smap.state_key.nunique():,}" if not smap.empty else "—")
-        k[2].metric("District records", f"{len(dmap):,}" if not dmap.empty else "—")
-    else:
-        k = st.columns(3)
-        k[0].metric("Registered merchants", fmt_count(snap["count"]))
-        k[1].metric("States with map records", f"{smap.state_key.nunique():,}" if not smap.empty else "—")
-        k[2].metric("District records", f"{len(dmap):,}" if not dmap.empty else "—")
-        st.caption("Registered merchant totals are cumulative life-to-date counts, not new merchant additions during this quarter.")
+    with st.container(key="page-section-summary"):
+        st.subheader(f"Selected scope summary · {label}")
+        if metric == "Transactions":
+            atv = snap["amount"] / snap["count"] if snap.get("amount") is not None and snap.get("count", 0) else None
+            k = st.columns(3)
+            k[0].metric("All transactions", fmt_count(snap["count"]))
+            k[1].metric("Total payment value", fmt_payment_value(snap.get("amount")))
+            k[2].metric("Average transaction value", fmt_average_ticket(atv))
+            if not any(c.get("Amount") is not None for c in snap.get("categories", [])):
+                st.caption("Category-level TPV is not provided by the source. Total TPV comes from the cleaned notebook tables.")
+        elif metric == "Users":
+            k = st.columns(3)
+            k[0].metric("Registered users", fmt_count(snap["count"]))
+            k[1].metric("States with map records", f"{smap.state_key.nunique():,}" if not smap.empty else "—")
+            k[2].metric("District records", f"{len(dmap):,}" if not dmap.empty else "—")
+        else:
+            k = st.columns(3)
+            k[0].metric("Registered merchants", fmt_count(snap["count"]))
+            k[1].metric("States with map records", f"{smap.state_key.nunique():,}" if not smap.empty else "—")
+            k[2].metric("District records", f"{len(dmap):,}" if not dmap.empty else "—")
+            st.caption("Registered merchant totals are cumulative life-to-date counts, not new merchant additions during this quarter.")
 
     state_agg = None
     if selected_state != "All India":
-        state_agg = state_aggregate(root, metric, selected_state, y, q)
-        if state_agg.get("available"):
-            st.subheader(f"{selected_state} · notebook-processed detail")
-            if metric == "Transactions" and state_agg.get("categories"):
-                cat_state = pd.DataFrame(state_agg["categories"])
-                total = float(cat_state["Transactions"].sum())
-                raw = cat_state["Transactions"].copy()
-                cat_state["Transactions"] = raw.map(fmt_count)
-                cat_state["Share"] = raw.div(total).fillna(0).map(lambda z: f"{z:.1%}")
-                st.dataframe(cat_state[["Category", "Transactions", "Share"]], use_container_width=True, hide_index=True)
-            elif state_agg.get("count") is not None:
-                st.metric("Registered users" if metric == "Users" else "Registered merchants", fmt_count(state_agg["count"]))
-        else:
-            st.caption(f"No cleaned {metric.lower()} aggregate was found for {selected_state} in {label}.")
+        with st.container(key="page-section-state-detail"):
+            state_agg = state_aggregate(root, metric, selected_state, y, q)
+            if state_agg.get("available"):
+                st.subheader(f"{selected_state} · notebook-processed detail")
+                if metric == "Transactions" and state_agg.get("categories"):
+                    cat_state = pd.DataFrame(state_agg["categories"])
+                    total = float(cat_state["Transactions"].sum())
+                    raw = cat_state["Transactions"].copy()
+                    cat_state["Transactions"] = raw.map(fmt_count)
+                    cat_state["Share"] = raw.div(total).fillna(0).map(lambda z: f"{z:.1%}")
+                    st.dataframe(cat_state[["Category", "Transactions", "Share"]], use_container_width=True, hide_index=True)
+                elif state_agg.get("count") is not None:
+                    st.metric("Registered users" if metric == "Users" else "Registered merchants", fmt_count(state_agg["count"]))
+            else:
+                st.caption(f"No cleaned {metric.lower()} aggregate was found for {selected_state} in {label}.")
 
     # User and merchant chart pages get a balanced donut + ranking row.
     if metric in ("Users", "Merchants"):
         _render_user_merchant_analytics_v16(metric, selected_state, smap, dmap, qs,
                                             root, y, q, ranking_level, amount_mode)
     else:
-        st.subheader(f"Rankings & category mix · {label}")
-        rank_col, cat_col = st.columns([1.05, 1], gap="large")
-        with rank_col:
-            st.markdown(f"**Top 10 · {ranking_level}**")
-            state_for_top = selected_state if ranking_level == "Districts" and selected_state != "All India" else None
-            top = top_rows(root, metric, y, q, ranking_level, amount_mode, state_for_top)
-            if not top.empty:
-                top = top.head(10).copy()
-                top["Formatted value"] = top.Value.map(fmt)
-                st.dataframe(top[["Name", "Formatted value"]], use_container_width=True, hide_index=True, height=350)
-                st.download_button("Download top ranking (CSV)", top[["Name", "Value"]].to_csv(index=False).encode("utf-8-sig"),
-                                   file_name=f"phonepe_top_{ranking_level.lower()}_{y}_Q{q}_{metric.lower()}.csv", mime="text/csv")
+        with st.container(key="page-section-analysis"):
+            st.subheader(f"Rankings & category mix · {label}")
+            rank_col, cat_col = st.columns([1.05, 1], gap="large")
+            with rank_col:
+                st.markdown(f"**Top 10 · {ranking_level}**")
+                state_for_top = selected_state if ranking_level == "Districts" and selected_state != "All India" else None
+                top = top_rows(root, metric, y, q, ranking_level, amount_mode, state_for_top)
+                if not top.empty:
+                    top = top.head(10).copy()
+                    top["Formatted value"] = top.Value.map(fmt)
+                    st.dataframe(top[["Name", "Formatted value"]], use_container_width=True, hide_index=True, height=350)
+                    st.download_button("Download top ranking (CSV)", top[["Name", "Value"]].to_csv(index=False).encode("utf-8-sig"),
+                                       file_name=f"phonepe_top_{ranking_level.lower()}_{y}_Q{q}_{metric.lower()}.csv", mime="text/csv")
+                else:
+                    st.info("No top-ranking rows were found for this metric and quarter.")
+            with cat_col:
+                if snap.get("categories"):
+                    st.markdown("**India transaction categories**")
+                    cat = pd.DataFrame(snap["categories"])
+                    raw_counts = cat["Transactions"].copy()
+                    cat["Transactions"] = raw_counts.map(fmt_count)
+                    cat["Share"] = raw_counts.div(raw_counts.sum()).fillna(0).map(lambda z: f"{z:.1%}")
+                    st.dataframe(cat[["Category", "Transactions", "Share"]], use_container_width=True, hide_index=True)
+                    if not any(c.get("Amount") is not None for c in snap["categories"]):
+                        st.caption("Category-level payment value is not present in the cleaned data. Category TPV is intentionally not estimated.")
+                    st.download_button("Download category mix (CSV)", pd.DataFrame(snap["categories"]).to_csv(index=False).encode("utf-8-sig"),
+                                       file_name=f"phonepe_transaction_categories_{y}_Q{q}.csv", mime="text/csv")
+                else:
+                    st.caption("No category breakdown is published for this selection.")
+
+    with st.container(key="page-section-geographic-map"):
+        st.subheader(f"Geographic map · {('India' if selected_state == 'All India' else selected_state)} {metric.lower()}")
+        st.caption("Map values use the notebook-cleaned tables. Choose States or Districts above; local boundaries provide the map shapes.")
+        if level == "Districts":
+            st.caption(f"{title} · {label}. State colours are shown nationally; district details appear when you zoom in (zoom level 5.6+).")
+            map_df = dmap.copy()
+            if state_key and not map_df.empty:
+                map_df = map_df[map_df.state_key == state_key]
+            district_geo_path = GEO_DATA_DIR / "district_boundaries.geojson"
+            state_geo_path = GEO_DATA_DIR / "state_boundaries.geojson"
+            state_geo, district_geo = read_geo(state_geo_path), read_geo(district_geo_path)
+            state_df = smap.copy()
+            if not state_df.empty:
+                state_df["value"] = state_df[value_col]
+                state_df["value_display"] = state_df[value_col].map(fmt)
+            if not map_df.empty:
+                map_df["value"] = map_df[value_col]
+                map_df["value_display"] = map_df[value_col].map(fmt)
+            state_joined = district_joined = None
+            if state_geo and not state_df.empty:
+                state_joined, _, _ = join_geo(state_geo, state_df, "States", "value", None)
+            if district_geo and not map_df.empty:
+                district_joined, matched, feature_count = join_geo(district_geo, map_df, "Districts", "value", state_key)
+                data_matched, data_total, data_missing = geo_data_coverage(district_joined or {"features": []}, map_df, "Districts")
+                st.caption(f"Local boundary coverage: {matched:,}/{feature_count:,} geometry features matched; {data_matched:,}/{data_total:,} notebook-cleaned district records have a polygon.")
+                if data_missing:
+                    st.warning(f"{len(data_missing):,} notebook-cleaned district records have no matching local polygon. Their PhonePe data remains available in the district table. Examples: {', '.join(data_missing[:5])}")
+            view = geo_view(district_joined or {"features": []}, state_key)
+            if state_joined or district_joined:
+                render_maplibre(state_joined, district_joined, view, level, title, metric_kind=metric, period_label=label)
             else:
-                st.info("No top-ranking rows were found for this metric and quarter.")
-        with cat_col:
-            if snap.get("categories"):
-                st.markdown("**India transaction categories**")
-                cat = pd.DataFrame(snap["categories"])
-                raw_counts = cat["Transactions"].copy()
-                cat["Transactions"] = raw_counts.map(fmt_count)
-                cat["Share"] = raw_counts.div(raw_counts.sum()).fillna(0).map(lambda z: f"{z:.1%}")
-                st.dataframe(cat[["Category", "Transactions", "Share"]], use_container_width=True, hide_index=True)
-                if not any(c.get("Amount") is not None for c in snap["categories"]):
-                    st.caption("Category-level payment value is not present in the cleaned data. Category TPV is intentionally not estimated.")
-                st.download_button("Download category mix (CSV)", pd.DataFrame(snap["categories"]).to_csv(index=False).encode("utf-8-sig"),
-                                   file_name=f"phonepe_transaction_categories_{y}_Q{q}.csv", mime="text/csv")
+                st.warning("No matching state or district geometries were available for this quarter and metric.")
+            if state_geo is None:
+                st.warning(f"State boundary geometry not found: {state_geo_path}")
+            if district_geo is None:
+                st.warning(f"District boundary geometry not found: {district_geo_path}")
+        else:
+            st.caption(f"{title} · {label}. State choropleth with distinct state boundaries.")
+            map_df = smap.copy()
+            geo_path = GEO_DATA_DIR / "state_boundaries.geojson"
+            if not map_df.empty:
+                map_df["value"] = map_df[value_col]
+                map_df["value_display"] = map_df[value_col].map(fmt)
+            geo = read_geo(geo_path)
+            if geo and not map_df.empty:
+                joined, matched, feature_count = join_geo(geo, map_df, "States", "value", None)
+                view = pdk.ViewState(latitude=22.5, longitude=82.5, zoom=3.2, pitch=0, bearing=0)
+                render_maplibre(joined, None, view, "States", title, metric_kind=metric, period_label=label)
+                st.caption(f"State boundary coverage: {matched:,}/{feature_count:,} geometry features matched.")
+            elif geo is None:
+                st.warning(f"State boundary geometry not found: {geo_path}")
+            elif map_df.empty:
+                st.warning("No notebook-cleaned state rows were found for this metric and quarter.")
+
+    with st.container(key="page-section-district-details"):
+        if level == "Districts":
+            st.subheader(f"District details · {selected_state}")
+            st.caption(f"All notebook-processed PhonePe district records for {label}; this table does not depend on boundary matching or map hover.")
+            details = dmap.copy()
+            if selected_state != "All India" and not details.empty:
+                details = details[details["state_key"] == state_key]
+            if not details.empty:
+                details = details.sort_values(value_col, ascending=False).copy()
+                details["State"] = details["state"].str.replace("-", " ").str.title()
+                details["District"] = details["district"].str.title()
+                details["Selected metric"] = details[value_col].map(fmt)
+                columns = ["State", "District", "Selected metric"]
+                if metric == "Transactions":
+                    details["Transaction count"] = details["count"].map(fmt_count)
+                    details["Transaction value"] = details["amount"].map(fmt_payment_value)
+                    columns = ["State", "District", "Transaction count", "Transaction value"]
+                st.metric("Notebook district rows", f"{len(details):,}")
+                st.dataframe(details[columns], use_container_width=True, hide_index=True, height=440)
+                csv_cols = [c for c in ["state", "district", "count", "amount", "secondary_count"] if c in details.columns]
+                st.download_button("Download district data (CSV)", details[csv_cols].to_csv(index=False).encode("utf-8-sig"),
+                                   file_name=f"phonepe_districts_{y}_Q{q}_{metric.lower()}.csv", mime="text/csv")
             else:
-                st.caption("No category breakdown is published for this selection.")
+                st.warning("No notebook-cleaned district rows were found for this metric and quarter.")
 
-    st.divider()
-    st.subheader(f"Geographic map · {('India' if selected_state == 'All India' else selected_state)} {metric.lower()}")
-    st.caption("Map values use the notebook-cleaned tables. Choose States or Districts above; local boundaries provide the map shapes.")
-    if level == "Districts":
-        st.caption(f"{title} · {label}. State colours are shown nationally; district details appear when you zoom in (zoom level 5.6+).")
-        map_df = dmap.copy()
-        if state_key and not map_df.empty:
-            map_df = map_df[map_df.state_key == state_key]
-        district_geo_path = GEO_DATA_DIR / "district_boundaries.geojson"
-        state_geo_path = GEO_DATA_DIR / "state_boundaries.geojson"
-        state_geo, district_geo = read_geo(state_geo_path), read_geo(district_geo_path)
-        state_df = smap.copy()
-        if not state_df.empty:
-            state_df["value"] = state_df[value_col]
-            state_df["value_display"] = state_df[value_col].map(fmt)
-        if not map_df.empty:
-            map_df["value"] = map_df[value_col]
-            map_df["value_display"] = map_df[value_col].map(fmt)
-        state_joined = district_joined = None
-        if state_geo and not state_df.empty:
-            state_joined, _, _ = join_geo(state_geo, state_df, "States", "value", None)
-        if district_geo and not map_df.empty:
-            district_joined, matched, feature_count = join_geo(district_geo, map_df, "Districts", "value", state_key)
-            data_matched, data_total, data_missing = geo_data_coverage(district_joined or {"features": []}, map_df, "Districts")
-            st.caption(f"Local boundary coverage: {matched:,}/{feature_count:,} geometry features matched; {data_matched:,}/{data_total:,} notebook-cleaned district records have a polygon.")
-            if data_missing:
-                st.warning(f"{len(data_missing):,} notebook-cleaned district records have no matching local polygon. Their PhonePe data remains available in the district table. Examples: {', '.join(data_missing[:5])}")
-        view = geo_view(district_joined or {"features": []}, state_key)
-        if state_joined or district_joined:
-            render_maplibre(state_joined, district_joined, view, level, title, metric_kind=metric, period_label=label)
-        else:
-            st.warning("No matching state or district geometries were available for this quarter and metric.")
-        if state_geo is None:
-            st.warning(f"State boundary geometry not found: {state_geo_path}")
-        if district_geo is None:
-            st.warning(f"District boundary geometry not found: {district_geo_path}")
-    else:
-        st.caption(f"{title} · {label}. State choropleth with distinct state boundaries.")
-        map_df = smap.copy()
-        geo_path = GEO_DATA_DIR / "state_boundaries.geojson"
-        if not map_df.empty:
-            map_df["value"] = map_df[value_col]
-            map_df["value_display"] = map_df[value_col].map(fmt)
-        geo = read_geo(geo_path)
-        if geo and not map_df.empty:
-            joined, matched, feature_count = join_geo(geo, map_df, "States", "value", None)
-            view = pdk.ViewState(latitude=22.5, longitude=82.5, zoom=3.2, pitch=0, bearing=0)
-            render_maplibre(joined, None, view, "States", title, metric_kind=metric, period_label=label)
-            st.caption(f"State boundary coverage: {matched:,}/{feature_count:,} geometry features matched.")
-        elif geo is None:
-            st.warning(f"State boundary geometry not found: {geo_path}")
-        elif map_df.empty:
-            st.warning("No notebook-cleaned state rows were found for this metric and quarter.")
-
-    if level == "Districts":
-        st.divider()
-        st.subheader(f"District details · {selected_state}")
-        st.caption(f"All notebook-processed PhonePe district records for {label}; this table does not depend on boundary matching or map hover.")
-        details = dmap.copy()
-        if selected_state != "All India" and not details.empty:
-            details = details[details["state_key"] == state_key]
-        if not details.empty:
-            details = details.sort_values(value_col, ascending=False).copy()
-            details["State"] = details["state"].str.replace("-", " ").str.title()
-            details["District"] = details["district"].str.title()
-            details["Selected metric"] = details[value_col].map(fmt)
-            columns = ["State", "District", "Selected metric"]
-            if metric == "Transactions":
-                details["Transaction count"] = details["count"].map(fmt_count)
-                details["Transaction value"] = details["amount"].map(fmt_payment_value)
-                columns = ["State", "District", "Transaction count", "Transaction value"]
-            st.metric("Notebook district rows", f"{len(details):,}")
-            st.dataframe(details[columns], use_container_width=True, hide_index=True, height=440)
-            csv_cols = [c for c in ["state", "district", "count", "amount", "secondary_count"] if c in details.columns]
-            st.download_button("Download district data (CSV)", details[csv_cols].to_csv(index=False).encode("utf-8-sig"),
-                               file_name=f"phonepe_districts_{y}_Q{q}_{metric.lower()}.csv", mime="text/csv")
-        else:
-            st.warning("No notebook-cleaned district rows were found for this metric and quarter.")
-
-    st.divider()
-    trend_heading = ("Quarterly trend · registered merchants (cumulative snapshots)"
-                     if metric == "Merchants" else
-                     "Quarterly trend · registered users (reported totals)" if metric == "Users" else
-                     f"Quarterly trend · {metric} · notebook-cleaned refreshed series")
-    st.subheader(trend_heading)
-    trend = []
-    for yy, qq in qs:
-        point = country_snapshot(root, metric, yy, qq)
-        value = (point["amount"] if amount_mode else point["count"]) if metric == "Transactions" else point["count"]
-        trend.append({"Quarter": f"Q{qq} {yy}", "Value": value})
-    if trend:
-        fig = px.line(pd.DataFrame(trend), x="Quarter", y="Value", markers=True, template="plotly_dark")
-        fig.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff", height=340,
-                          xaxis_title="", yaxis_title=title)
-        st.plotly_chart(fig, use_container_width=True)
+    with st.container(key="page-section-quarterly-trend"):
+        trend_heading = ("Quarterly trend · registered merchants (cumulative snapshots)"
+                         if metric == "Merchants" else
+                         "Quarterly trend · registered users (reported totals)" if metric == "Users" else
+                         f"Quarterly trend · {metric} · notebook-cleaned refreshed series")
+        st.subheader(trend_heading)
+        trend = []
+        for yy, qq in qs:
+            point = country_snapshot(root, metric, yy, qq)
+            value = (point["amount"] if amount_mode else point["count"]) if metric == "Transactions" else point["count"]
+            trend.append({"Quarter": f"Q{qq} {yy}", "Value": value})
+        if trend:
+            fig = px.line(pd.DataFrame(trend), x="Quarter", y="Value", markers=True, template="plotly_dark")
+            fig.update_layout(paper_bgcolor="#090511", plot_bgcolor="#090511", font_color="#eee6ff", height=340,
+                              xaxis_title="", yaxis_title=title)
+            st.plotly_chart(fig, use_container_width=True)
 
 
 def main():
     page = _render_sidebar()
-    logo_col, heading_col = st.columns([0.065, 1], gap="small")
-    with logo_col:
-        st.image(str(PROJECT_ROOT / "images" / "phonepe_logo_circle.png"), width=48)
-    with heading_col:
-        st.markdown(
-            '<div class="pulse-title">PhonePe Pulse</div>'
-            '<div class="pulse-sub">India’s digital payments story · Notebook-cleaned data edition</div>',
-            unsafe_allow_html=True,
-        )
+    if page == "Overview":
+        with st.container(key="overview-hero"):
+            logo_col, heading_col = st.columns([0.08, 1], gap="small", vertical_alignment="center")
+            with logo_col:
+                st.image(str(PROJECT_ROOT / "images" / "phonepe_logo_circle.png"), width=64)
+            with heading_col:
+                st.markdown(
+                    '<div class="overview-kicker">PHONEPE PULSE &nbsp; / &nbsp; INDIA PAYMENTS INTELLIGENCE</div>'
+                    '<div class="overview-hero-title">India Pulse Overview</div>'
+                    '<div class="overview-hero-copy">National scale, payment mix, and geographic trends at a glance.</div>'
+                    '<div class="overview-hero-rule"></div>',
+                    unsafe_allow_html=True,
+                )
+    else:
+        hero_copy = {
+            "Transactions": "Volume, payment value, and category mix for the selected quarter.",
+            "Users": "Registered user footprint and geographic distribution.",
+            "Merchants": "Registered merchant footprint and geographic distribution.",
+            "Data coverage": "Source completeness, reconciliation, and notebook quality checks.",
+        }
+        with st.container(key="page-hero"):
+            logo_col, heading_col = st.columns([0.08, 1], gap="small", vertical_alignment="center")
+            with logo_col:
+                st.image(str(PROJECT_ROOT / "images" / "phonepe_logo_circle.png"), width=64)
+            with heading_col:
+                st.markdown(
+                    f'<div class="overview-kicker">PHONEPE PULSE &nbsp; / &nbsp; INDIA PAYMENTS INTELLIGENCE</div>'
+                    f'<div class="overview-hero-title">{page}</div>'
+                    f'<div class="overview-hero-copy">{hero_copy.get(page, "Notebook-cleaned PhonePe Pulse data.")}</div>'
+                    '<div class="overview-hero-rule"></div>',
+                    unsafe_allow_html=True,
+                )
 
     # Load the notebook exports. The app does not read raw PhonePe JSON files.
     root = find_data_root("")
@@ -1532,7 +1820,14 @@ def main():
         st.caption("Run the analysis notebook first so it creates outputs/cleaned_data/*.csv, then refresh this page.")
         st.stop()
 
-    y, q, selected_state, level, amount_mode, extra_filter = _render_filter_bar(root, page)
+    if page == "Overview":
+        with st.container(key="overview-filter-panel"):
+            st.subheader("Report filters")
+            y, q, selected_state, level, amount_mode, extra_filter = _render_filter_bar(root, page)
+    else:
+        with st.container(key="page-filter-panel"):
+            st.subheader("Report filters")
+            y, q, selected_state, level, amount_mode, extra_filter = _render_filter_bar(root, page)
     if page == "Overview":
         _render_overview(root, y, q, selected_state, level, extra_filter)
     elif page in METRICS:
