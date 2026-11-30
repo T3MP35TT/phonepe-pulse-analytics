@@ -1,0 +1,112 @@
+check,observed,expected,difference,status,note
+Valid JSON files,11184.0,11184.0,0.0,PASS,Every discovered file should be readable.
+JSON reading errors,0.0,0.0,0.0,PASS,
+Duplicate category rows,0.0,0.0,0.0,PASS,
+Duplicate state-quarter rows,0.0,0.0,0.0,PASS,
+Duplicate district-quarter rows,0.0,0.0,0.0,PASS,
+Negative values: transaction_count,0.0,0.0,0.0,PASS,
+Negative values: transaction_amount_inr,0.0,0.0,0.0,PASS,
+Negative values: registered_users,0.0,0.0,0.0,PASS,
+Negative values: registered_merchants,0.0,0.0,0.0,PASS,
+2018Q1: Aggregated vs Map transactions,139978472.0,139978472.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2018Q2: Aggregated vs Map transactions,193648476.0,193648476.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2018Q3: Aggregated vs Map transactions,347025910.0,347025910.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2018Q4: Aggregated vs Map transactions,428390875.0,428390875.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2019Q1: Aggregated vs Map transactions,720286340.0,720286340.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2019Q2: Aggregated vs Map transactions,827651243.0,827651243.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2019Q3: Aggregated vs Map transactions,1105941812.0,1105941812.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2019Q4: Aggregated vs Map transactions,1470544201.0,1470544201.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2020Q1: Aggregated vs Map transactions,1632700391.0,1632700391.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2020Q2: Aggregated vs Map transactions,1460073590.0,1460073590.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2020Q3: Aggregated vs Map transactions,2048019938.0,2048019938.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2020Q4: Aggregated vs Map transactions,2881872698.0,2881872698.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2021Q1: Aggregated vs Map transactions,3465701161.0,3465701161.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2021Q2: Aggregated vs Map transactions,3950564961.0,3950564961.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2021Q3: Aggregated vs Map transactions,5272656661.0,5272656661.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2021Q4: Aggregated vs Map transactions,5764603037.0,5764603037.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2022Q1: Aggregated vs Map transactions,7423558782.0,7423558782.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2022Q2: Aggregated vs Map transactions,8953703516.0,8953703516.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2022Q3: Aggregated vs Map transactions,10537204847.0,10537204847.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2022Q4: Aggregated vs Map transactions,11726259964.0,11726259964.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2023Q1: Aggregated vs Map transactions,13096484122.0,13096484122.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2023Q2: Aggregated vs Map transactions,15116188269.0,15116188269.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2023Q3: Aggregated vs Map transactions,17048164659.0,17048164659.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2023Q4: Aggregated vs Map transactions,19035135042.0,19035135042.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2024Q1: Aggregated vs Map transactions,21249834578.0,21249834578.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2024Q2: Aggregated vs Map transactions,24032135939.0,24032135939.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2024Q3: Aggregated vs Map transactions,25827563643.0,25827563643.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2024Q4: Aggregated vs Map transactions,28223944837.0,28223944837.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2025Q1: Aggregated vs Map transactions,29508297215.0,29508297215.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2025Q2: Aggregated vs Map transactions,31134210599.0,31134210599.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2025Q3: Aggregated vs Map transactions,33007997900.0,33007997900.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2025Q4: Aggregated vs Map transactions,34893534253.0,34893534253.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2026Q1: Aggregated vs Map transactions,36251699085.0,36251699085.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2026Q2: Aggregated vs Map transactions,38664285691.0,38664285691.0,0.0,PASS,Both source values are kept. Differences are not changed automatically.
+2018Q1: country user vs state Map,47483331.0,47483331.0,0.0,PASS,
+2018Q2: country user vs state Map,64487449.0,64487449.0,0.0,PASS,
+2018Q3: country user vs state Map,80451695.0,80451695.0,0.0,PASS,
+2018Q4: country user vs state Map,103041018.0,103041018.0,0.0,PASS,
+2019Q1: country user vs state Map,124474095.0,124474095.0,0.0,PASS,
+2019Q2: country user vs state Map,142792343.0,142792343.0,0.0,PASS,
+2019Q3: country user vs state Map,161077774.0,161077774.0,0.0,PASS,
+2019Q4: country user vs state Map,179919543.0,179919543.0,0.0,PASS,
+2020Q1: country user vs state Map,199439769.0,199439769.0,0.0,PASS,
+2020Q2: country user vs state Map,220938543.0,220938543.0,0.0,PASS,
+2020Q3: country user vs state Map,243215163.0,243215163.0,0.0,PASS,
+2020Q4: country user vs state Map,266217911.0,266217911.0,0.0,PASS,
+2021Q1: country user vs state Map,287013158.0,287013158.0,0.0,PASS,
+2021Q2: country user vs state Map,306887085.0,306887085.0,0.0,PASS,
+2021Q3: country user vs state Map,329261090.0,329261090.0,0.0,PASS,
+2021Q4: country user vs state Map,351735253.0,351735253.0,0.0,PASS,
+2022Q1: country user vs state Map,373458895.0,373458895.0,0.0,PASS,
+2022Q2: country user vs state Map,393808126.0,393808126.0,0.0,PASS,
+2022Q3: country user vs state Map,415288831.0,415288831.0,0.0,PASS,
+2022Q4: country user vs state Map,435986267.0,435986267.0,0.0,PASS,
+2023Q1: country user vs state Map,455409990.0,455409990.0,0.0,PASS,
+2023Q2: country user vs state Map,473707081.0,473707081.0,0.0,PASS,
+2023Q3: country user vs state Map,493224570.0,493224570.0,0.0,PASS,
+2023Q4: country user vs state Map,512970015.0,512970015.0,0.0,PASS,
+2024Q1: country user vs state Map,534970739.0,534970739.0,0.0,PASS,
+2024Q2: country user vs state Map,556801420.0,556801420.0,0.0,PASS,
+2024Q3: country user vs state Map,578589126.0,578589126.0,0.0,PASS,
+2024Q4: country user vs state Map,598686585.0,598686585.0,0.0,PASS,
+2025Q1: country user vs state Map,618397806.0,618397806.0,0.0,PASS,
+2025Q2: country user vs state Map,637393317.0,637393317.0,0.0,PASS,
+2025Q3: country user vs state Map,657562800.0,657562800.0,0.0,PASS,
+2025Q4: country user vs state Map,676844921.0,676844921.0,0.0,PASS,
+2026Q1: country user vs state Map,694567756.0,694567756.0,0.0,PASS,
+2026Q2: country user vs state Map,711653262.0,711653262.0,0.0,PASS,
+2018Q1: country merchant vs state Map,13116.0,13116.0,0.0,PASS,
+2018Q2: country merchant vs state Map,28401.0,28401.0,0.0,PASS,
+2018Q3: country merchant vs state Map,185378.0,185378.0,0.0,PASS,
+2018Q4: country merchant vs state Map,866328.0,866328.0,0.0,PASS,
+2019Q1: country merchant vs state Map,2911661.0,2911661.0,0.0,PASS,
+2019Q2: country merchant vs state Map,5273186.0,5273186.0,0.0,PASS,
+2019Q3: country merchant vs state Map,7174622.0,7174622.0,0.0,PASS,
+2019Q4: country merchant vs state Map,8730394.0,8730394.0,0.0,PASS,
+2020Q1: country merchant vs state Map,10191200.0,10191200.0,0.0,PASS,
+2020Q2: country merchant vs state Map,10814817.0,10814817.0,0.0,PASS,
+2020Q3: country merchant vs state Map,12747549.0,12747549.0,0.0,PASS,
+2020Q4: country merchant vs state Map,15655589.0,15655589.0,0.0,PASS,
+2021Q1: country merchant vs state Map,18606666.0,18606666.0,0.0,PASS,
+2021Q2: country merchant vs state Map,20165241.0,20165241.0,0.0,PASS,
+2021Q3: country merchant vs state Map,22890624.0,22890624.0,0.0,PASS,
+2021Q4: country merchant vs state Map,25772309.0,25772309.0,0.0,PASS,
+2022Q1: country merchant vs state Map,28969860.0,28969860.0,0.0,PASS,
+2022Q2: country merchant vs state Map,31234187.0,31234187.0,0.0,PASS,
+2022Q3: country merchant vs state Map,33142892.0,33142892.0,0.0,PASS,
+2022Q4: country merchant vs state Map,34914715.0,34914715.0,0.0,PASS,
+2023Q1: country merchant vs state Map,34943184.0,34943184.0,0.0,PASS,
+2023Q2: country merchant vs state Map,35719392.0,35719392.0,0.0,PASS,
+2023Q3: country merchant vs state Map,36887945.0,36887945.0,0.0,PASS,
+2023Q4: country merchant vs state Map,38058561.0,38058561.0,0.0,PASS,
+2024Q1: country merchant vs state Map,39484149.0,39484149.0,0.0,PASS,
+2024Q2: country merchant vs state Map,40872218.0,40872218.0,0.0,PASS,
+2024Q3: country merchant vs state Map,42251032.0,42251032.0,0.0,PASS,
+2024Q4: country merchant vs state Map,43635883.0,43635883.0,0.0,PASS,
+2025Q1: country merchant vs state Map,44874862.0,44874862.0,0.0,PASS,
+2025Q2: country merchant vs state Map,46011340.0,46011340.0,0.0,PASS,
+2025Q3: country merchant vs state Map,47192762.0,47192762.0,0.0,PASS,
+2025Q4: country merchant vs state Map,48650084.0,48650084.0,0.0,PASS,
+2026Q1: country merchant vs state Map,49642630.0,49642630.0,0.0,PASS,
+2026Q2: country merchant vs state Map,50705249.0,50705249.0,0.0,PASS,

@@ -1,0 +1,3 @@
+task,selected_model,holdout_score,holdout_rows
+classification,Logistic Regression,0.6011820587235343,3132
+regression,Random Forest Regressor,2023715.1630444892,3132

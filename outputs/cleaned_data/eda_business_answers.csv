@@ -1,0 +1,21 @@
+business_question,computed_answer,evidence_or_definition
+1. What is the complete available quarter range?,2018Q1 to 2026Q2,34 quarters found in the repository files.
+2. What is the latest national transaction count?,"38,664,285,691",2026Q2
+3. What is the latest national TPV?,"₹4,549,645.36 crore",Sum of official state Map transaction amounts.
+4. What is the latest average transaction value?,"₹1,176.70",TPV divided by transactions.
+5. How many registered users are reported nationally?,"711,653,262",2026Q2
+6. How many registered merchants are reported nationally?,"50,705,249",2026Q2
+7. Which state leads transaction count?,maharashtra,2026Q2
+8. Which state leads TPV?,maharashtra,2026Q2
+9. Which state leads registered users?,uttar pradesh,2026Q2
+10. Which state leads registered merchants?,uttar pradesh,2026Q2
+11. Which district leads transaction count?,bengaluru urban district,2026Q2
+12. Which district leads TPV?,bengaluru urban district,2026Q2
+13. Which district leads registered users?,bengaluru urban district,2026Q2
+14. Which district leads registered merchants?,bengaluru urban district,2026Q2
+15. Which category has the highest transaction count?,Business,2026Q2
+16. What share does the largest category contribute?,63.86%,Category count divided by total category count.
+17. What is the top-five state share of TPV?,53.74%,2026Q2
+18. How many districts appear in the latest transaction Map?,783,2026Q2
+19. What is the latest national transaction YoY growth?,24.19%,Current quarter compared with the same quarter last year.
+20. How many valid source JSON files were found?,"11,184",All available source families.

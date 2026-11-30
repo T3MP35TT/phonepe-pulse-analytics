@@ -1,0 +1,123 @@
+task,feature,importance
+classification,transaction_count,2.4379178572180633
+classification,transaction_count_lag1,4.606814710379779
+classification,transaction_count_lag4,2.83742666722307
+classification,transaction_amount_inr,6.107946885307038
+classification,transaction_amount_inr_lag1,7.832237380334357
+classification,registered_users,0.5949248944661787
+classification,registered_users_lag1,0.588892107466512
+classification,registered_merchants,2.8433907931742253
+classification,registered_merchants_lag1,2.32348993355708
+classification,avg_ticket_value_inr,0.17845305403553555
+classification,avg_ticket_value_inr_lag1,0.3311988798786063
+classification,transactions_per_user,0.8480978323289923
+classification,merchants_per_1000_users,0.3766514622508087
+classification,transaction_count_qoq_growth,0.06741118160796493
+classification,transaction_count_yoy_growth,0.0066611414143197
+classification,transaction_count_rolling4_mean,3.628027177038557
+classification,transaction_count_rolling4_std,0.3034292829438481
+classification,quarter_num,0.2790697377619332
+classification,target_quarter_num,0.28317902559675107
+classification,year,0.045926580835855844
+classification,target_year,0.04577661714790872
+classification,category_share_p2p,0.3821351803410978
+classification,category_share_retail,0.34134375244763304
+classification,category_share_utility,0.376508571875668
+classification,state_key_andaman and nicobar islands,0.13146567029236936
+classification,state_key_andhra pradesh,0.3370854134370769
+classification,state_key_arunachal pradesh,0.15269146748176962
+classification,state_key_assam,0.011396194958629988
+classification,state_key_bihar,0.022885371636212033
+classification,state_key_chandigarh,0.047545153406702415
+classification,state_key_chhattisgarh,0.15355910905722484
+classification,state_key_dadra and nagar haveli and daman and diu,0.041046024782757665
+classification,state_key_delhi,0.07485756890046018
+classification,state_key_goa,0.044102184345320115
+classification,state_key_gujarat,0.08495085980615386
+classification,state_key_haryana,0.08207391647989919
+classification,state_key_himachal pradesh,0.26135768153078975
+classification,state_key_jammu and kashmir,0.35407982215401973
+classification,state_key_jharkhand,0.06607045208554563
+classification,state_key_karnataka,0.2240087510611335
+classification,state_key_kerala,0.09943538759997038
+classification,state_key_ladakh,0.14287988184495107
+classification,state_key_lakshadweep,0.08010110545994589
+classification,state_key_madhya pradesh,0.28030429326306205
+classification,state_key_maharashtra,0.20773688419764458
+classification,state_key_manipur,0.33783304931059543
+classification,state_key_meghalaya,0.20819699817709553
+classification,state_key_mizoram,0.17327923764832381
+classification,state_key_nagaland,0.27561883432438045
+classification,state_key_odisha,0.18716956530351098
+classification,state_key_puducherry,0.037745304148897124
+classification,state_key_punjab,0.12924171482724792
+classification,state_key_rajasthan,0.15161147582424614
+classification,state_key_sikkim,0.010619803658896162
+classification,state_key_tamil nadu,0.051721519271436006
+classification,state_key_telangana,0.3272313458593934
+classification,state_key_tripura,0.062248266477602454
+classification,state_key_uttar pradesh,0.11211252600175958
+classification,state_key_uttarakhand,0.251614124179876
+classification,state_key_west bengal,0.05883789684663703
+classification,state_key_nan,0.0
+regression,transaction_count,0.9934354021017094
+regression,transaction_count_lag1,0.00036383714510043714
+regression,transaction_count_lag4,0.0004468681599489949
+regression,transaction_amount_inr,0.0005927418909220597
+regression,transaction_amount_inr_lag1,0.00032683111366442084
+regression,registered_users,0.0007015033712484702
+regression,registered_users_lag1,0.00021058517864707278
+regression,registered_merchants,8.800595850451393e-05
+regression,registered_merchants_lag1,0.00011307893956907889
+regression,avg_ticket_value_inr,0.00018005331042303754
+regression,avg_ticket_value_inr_lag1,0.00024768639748957706
+regression,transactions_per_user,0.0002734997301018335
+regression,merchants_per_1000_users,0.0001053034119387815
+regression,transaction_count_qoq_growth,0.0009804931688655407
+regression,transaction_count_yoy_growth,0.0002842423539667875
+regression,transaction_count_rolling4_mean,0.00031185921590484207
+regression,transaction_count_rolling4_std,0.00021917446542489655
+regression,quarter_num,6.152673553966468e-05
+regression,target_quarter_num,5.453566391749813e-05
+regression,year,0.00010834766535997263
+regression,target_year,7.105172000272265e-05
+regression,category_share_p2p,0.0003381951769668699
+regression,category_share_retail,0.0001904959473043425
+regression,category_share_utility,0.00015188836764644712
+regression,state_key_andaman and nicobar islands,4.786805127590164e-07
+regression,state_key_andhra pradesh,1.352370042857393e-06
+regression,state_key_arunachal pradesh,4.5688718609105236e-06
+regression,state_key_assam,2.1984564476182145e-06
+regression,state_key_bihar,4.054948440004269e-06
+regression,state_key_chandigarh,4.7398630874158844e-07
+regression,state_key_chhattisgarh,3.3278800147890964e-06
+regression,state_key_dadra and nagar haveli and daman and diu,3.9050500910859965e-07
+regression,state_key_delhi,2.7992100650117448e-06
+regression,state_key_goa,1.055329945629617e-07
+regression,state_key_gujarat,1.7676330174557978e-06
+regression,state_key_haryana,1.4218022828219367e-06
+regression,state_key_himachal pradesh,2.839624720630131e-06
+regression,state_key_jammu and kashmir,3.784554671181698e-05
+regression,state_key_jharkhand,2.142019821823394e-06
+regression,state_key_karnataka,2.3207278931046614e-06
+regression,state_key_kerala,6.995973003778021e-07
+regression,state_key_ladakh,4.522513841762226e-07
+regression,state_key_lakshadweep,1.9648610207297382e-07
+regression,state_key_madhya pradesh,3.5335456720301576e-06
+regression,state_key_maharashtra,2.320466314949222e-06
+regression,state_key_manipur,1.6351984045756955e-05
+regression,state_key_meghalaya,1.449746877580339e-06
+regression,state_key_mizoram,1.374852634009386e-06
+regression,state_key_nagaland,6.136587370078202e-06
+regression,state_key_odisha,1.131896424935563e-05
+regression,state_key_puducherry,8.245388067354565e-07
+regression,state_key_punjab,4.6002763956895524e-06
+regression,state_key_rajasthan,2.3499214434278555e-06
+regression,state_key_sikkim,2.7504208748212327e-07
+regression,state_key_tamil nadu,3.7555885180562842e-06
+regression,state_key_telangana,3.2807052047994877e-06
+regression,state_key_tripura,1.1482558997232269e-06
+regression,state_key_uttar pradesh,6.160639583543747e-06
+regression,state_key_uttarakhand,3.7253392488873443e-06
+regression,state_key_west bengal,4.7502245499981604e-06
+regression,state_key_nan,0.0

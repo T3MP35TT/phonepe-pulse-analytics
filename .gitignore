@@ -1,0 +1,58 @@
+# Python environments
+.venv/
+.venv_*/
+venv/
+env/
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+**/.streamlit/secrets.toml
+
+# Local clone; the notebook can clone it when needed
+/data_sources/phonepe-pulse/
+
+# Large generated model binaries; keep the result CSVs
+/outputs/model_results/*.joblib
+/outputs/model_results/*.pkl
+
+# Local experiment tracking
+/mlruns/
+
+# Front-end build/cache files, including archived copies
+node_modules/
+dist/
+playwright-report/
+test-results/
+
+# OS files and logs
+.DS_Store
+Thumbs.db
+*.log# Archived and retired projects
+/_archive_legacy_20261129/
+/_archive_website_20261129/
+/web/
+/.github/
+/tests/
+# Local source and legacy pipelines
+/data/
+/data_build/
+/ml/
+# Large generated models
+# Streamlit development backups
+/streamlit_app/app.py.*
+/streamlit_app/app_*.py
+/streamlit_app/*.bak
+*.bak
+*.zip
+*.pem
+*.key

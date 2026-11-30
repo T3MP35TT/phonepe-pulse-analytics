@@ -1,0 +1,961 @@
+metric,level,name,top_rank,top_value,map_value,difference
+transaction,state,maharashtra,1,5064451991.0,5064451991.0,0.0
+transaction,state,karnataka,2,4491711923.0,4491711923.0,0.0
+transaction,state,telangana,3,3878232440.0,3878232440.0,0.0
+transaction,state,uttar pradesh,4,3665306240.0,3665306240.0,0.0
+transaction,state,andhra pradesh,5,3245956863.0,3245956863.0,0.0
+transaction,state,rajasthan,6,2553428529.0,2553428529.0,0.0
+transaction,state,bihar,7,2289051873.0,2289051873.0,0.0
+transaction,state,madhya pradesh,8,2283838085.0,2283838085.0,0.0
+transaction,state,west bengal,9,1782353009.0,1782353009.0,0.0
+transaction,state,odisha,10,1523130010.0,1523130010.0,0.0
+transaction,district,bengaluru urban district,1,2113433404.0,2113433404.0,0.0
+transaction,district,pune district,2,1190115541.0,1190115541.0,0.0
+transaction,district,rangareddy district,3,845329674.0,845329674.0,0.0
+transaction,district,medchal malkajgiri district,4,759040841.0,759040841.0,0.0
+transaction,district,jaipur district,5,637259898.0,637259898.0,0.0
+transaction,district,hyderabad district,6,572092204.0,572092204.0,0.0
+transaction,district,gautambuddha nagar district,7,431415785.0,431415785.0,0.0
+transaction,district,gurugram district,8,405201286.0,405201286.0,0.0
+transaction,district,thane district,9,346477174.0,346477174.0,0.0
+transaction,district,indore district,10,339895092.0,339895092.0,0.0
+transaction,district,south andaman district,1,6820738.0,6820738.0,0.0
+transaction,district,north and middle andaman district,2,632360.0,632360.0,0.0
+transaction,district,nicobar district,3,299997.0,299997.0,0.0
+transaction,district,visakhapatnam district,1,304675634.0,304675634.0,0.0
+transaction,district,ntr district,2,237905762.0,237905762.0,0.0
+transaction,district,tirupati district,3,225322514.0,225322514.0,0.0
+transaction,district,guntur district,4,198471270.0,198471270.0,0.0
+transaction,district,sri potti sriramulu nellore district,5,167305685.0,167305685.0,0.0
+transaction,district,kakinada district,6,150675340.0,150675340.0,0.0
+transaction,district,ananthapuramu district,7,140056538.0,140056538.0,0.0
+transaction,district,east godavari district,8,137797638.0,137797638.0,0.0
+transaction,district,eluru district,9,131965615.0,131965615.0,0.0
+transaction,district,prakasam district,10,128930871.0,128930871.0,0.0
+transaction,district,itanagar capital complex district,1,11925439.0,11925439.0,0.0
+transaction,district,papum pare district,2,3663025.0,3663025.0,0.0
+transaction,district,west kameng district,3,3063367.0,3063367.0,0.0
+transaction,district,east siang district,4,2793491.0,2793491.0,0.0
+transaction,district,west siang district,5,2057515.0,2057515.0,0.0
+transaction,district,namsai district,6,1998330.0,1998330.0,0.0
+transaction,district,changlang district,7,1881575.0,1881575.0,0.0
+transaction,district,lohit district,8,1510531.0,1510531.0,0.0
+transaction,district,tawang district,9,1396678.0,1396678.0,0.0
+transaction,district,lower dibang valley district,10,1257423.0,1257423.0,0.0
+transaction,district,kamrup metropolitan district,1,79523271.0,79523271.0,0.0
+transaction,district,barpeta district,2,38736056.0,38736056.0,0.0
+transaction,district,dhubri district,3,33561698.0,33561698.0,0.0
+transaction,district,nagaon district,4,29307996.0,29307996.0,0.0
+transaction,district,kamrup district,5,28257339.0,28257339.0,0.0
+transaction,district,cachar district,6,26018006.0,26018006.0,0.0
+transaction,district,goalpara district,7,23737889.0,23737889.0,0.0
+transaction,district,darrang district,8,21610773.0,21610773.0,0.0
+transaction,district,bongaigaon district,9,20085153.0,20085153.0,0.0
+transaction,district,hojai district,10,19368667.0,19368667.0,0.0
+transaction,district,patna district,1,252700915.0,252700915.0,0.0
+transaction,district,purbi champaran district,2,140716258.0,140716258.0,0.0
+transaction,district,muzaffarpur district,3,120957767.0,120957767.0,0.0
+transaction,district,pashchim champaran district,4,104473063.0,104473063.0,0.0
+transaction,district,gaya district,5,93692841.0,93692841.0,0.0
+transaction,district,purnea district,6,83663761.0,83663761.0,0.0
+transaction,district,saran district,7,80750696.0,80750696.0,0.0
+transaction,district,samastipur district,8,79535856.0,79535856.0,0.0
+transaction,district,darbhanga district,9,76137061.0,76137061.0,0.0
+transaction,district,katihar district,10,74442821.0,74442821.0,0.0
+transaction,district,chandigarh district,1,25137055.0,25137055.0,0.0
+transaction,district,raipur district,1,133634746.0,133634746.0,0.0
+transaction,district,durg district,2,64109778.0,64109778.0,0.0
+transaction,district,bilaspur district,3,63534413.0,63534413.0,0.0
+transaction,district,raigarh district,4,40139436.0,40139436.0,0.0
+transaction,district,korba district,5,39693602.0,39693602.0,0.0
+transaction,district,surguja district,6,23181503.0,23181503.0,0.0
+transaction,district,janjgir champa district,7,22795210.0,22795210.0,0.0
+transaction,district,balodabazar bhatapara district,8,20168991.0,20168991.0,0.0
+transaction,district,mahasamund district,9,19256541.0,19256541.0,0.0
+transaction,district,bastar district,10,17986213.0,17986213.0,0.0
+transaction,district,dadra and nagar haveli district,1,21410200.0,21410200.0,0.0
+transaction,district,daman district,2,10968314.0,10968314.0,0.0
+transaction,district,diu district,3,657709.0,657709.0,0.0
+transaction,district,south east district,1,161160262.0,161160262.0,0.0
+transaction,district,south west district,2,152799651.0,152799651.0,0.0
+transaction,district,central district,3,138308624.0,138308624.0,0.0
+transaction,district,new delhi district,4,126479485.0,126479485.0,0.0
+transaction,district,west district,5,103992037.0,103992037.0,0.0
+transaction,district,north district,6,101611929.0,101611929.0,0.0
+transaction,district,north west district,7,99528310.0,99528310.0,0.0
+transaction,district,south district,8,87191033.0,87191033.0,0.0
+transaction,district,east district,9,80858374.0,80858374.0,0.0
+transaction,district,shahdara district,10,62806814.0,62806814.0,0.0
+transaction,district,north goa district,1,32267206.0,32267206.0,0.0
+transaction,district,south goa district,2,22941591.0,22941591.0,0.0
+transaction,district,ahmedabad district,1,260700084.0,260700084.0,0.0
+transaction,district,surat district,2,201601478.0,201601478.0,0.0
+transaction,district,vadodara district,3,66298282.0,66298282.0,0.0
+transaction,district,kachchh district,4,60579670.0,60579670.0,0.0
+transaction,district,gandhinagar district,5,60548590.0,60548590.0,0.0
+transaction,district,bharuch district,6,54956816.0,54956816.0,0.0
+transaction,district,valsad district,7,51903972.0,51903972.0,0.0
+transaction,district,banaskantha district,8,39156532.0,39156532.0,0.0
+transaction,district,mahesana district,9,38171930.0,38171930.0,0.0
+transaction,district,vav tharad district,10,36805128.0,36805128.0,0.0
+transaction,district,gurugram district,1,405201286.0,405201286.0,0.0
+transaction,district,faridabad district,2,166618683.0,166618683.0,0.0
+transaction,district,rewari district,3,57775474.0,57775474.0,0.0
+transaction,district,sonipat district,4,56947232.0,56947232.0,0.0
+transaction,district,nuh district,5,55133036.0,55133036.0,0.0
+transaction,district,palwal district,6,54368476.0,54368476.0,0.0
+transaction,district,jhajjar district,7,41818978.0,41818978.0,0.0
+transaction,district,panipat district,8,37978024.0,37978024.0,0.0
+transaction,district,hisar district,9,36869760.0,36869760.0,0.0
+transaction,district,rohtak district,10,29566479.0,29566479.0,0.0
+transaction,district,solan district,1,17710629.0,17710629.0,0.0
+transaction,district,kangra district,2,13562231.0,13562231.0,0.0
+transaction,district,shimla district,3,7992452.0,7992452.0,0.0
+transaction,district,kullu district,4,7910270.0,7910270.0,0.0
+transaction,district,sirmaur district,5,6086236.0,6086236.0,0.0
+transaction,district,mandi district,6,5727956.0,5727956.0,0.0
+transaction,district,una district,7,4304644.0,4304644.0,0.0
+transaction,district,hamirpur district,8,3753732.0,3753732.0,0.0
+transaction,district,chamba district,9,2978163.0,2978163.0,0.0
+transaction,district,bilaspur district,10,2815832.0,63534413.0,-60718581.0
+transaction,district,jammu district,1,36376849.0,36376849.0,0.0
+transaction,district,srinagar district,2,21983296.0,21983296.0,0.0
+transaction,district,baramulla district,3,14493705.0,14493705.0,0.0
+transaction,district,anantnag district,4,12753501.0,12753501.0,0.0
+transaction,district,kupwara district,5,12264398.0,12264398.0,0.0
+transaction,district,budgam district,6,8763825.0,8763825.0,0.0
+transaction,district,pulwama district,7,7936368.0,7936368.0,0.0
+transaction,district,samba district,8,7902714.0,7902714.0,0.0
+transaction,district,rajouri district,9,7841470.0,7841470.0,0.0
+transaction,district,udhampur district,10,7647998.0,7647998.0,0.0
+transaction,district,ranchi district,1,141573465.0,141573465.0,0.0
+transaction,district,dhanbad district,2,74512731.0,74512731.0,0.0
+transaction,district,hazaribag district,3,65325880.0,65325880.0,0.0
+transaction,district,bokaro district,4,62276101.0,62276101.0,0.0
+transaction,district,east singhbhum district,5,60278892.0,60278892.0,0.0
+transaction,district,palamu district,6,55340012.0,55340012.0,0.0
+transaction,district,giridih district,7,55023454.0,55023454.0,0.0
+transaction,district,garhwa district,8,35094203.0,35094203.0,0.0
+transaction,district,deoghar district,9,33053789.0,33053789.0,0.0
+transaction,district,ramgarh district,10,32965214.0,32965214.0,0.0
+transaction,district,bengaluru urban district,1,2113433404.0,2113433404.0,0.0
+transaction,district,mysuru district,2,183550671.0,183550671.0,0.0
+transaction,district,belagavi district,3,169229045.0,169229045.0,0.0
+transaction,district,bengaluru rural district,4,158598671.0,158598671.0,0.0
+transaction,district,tumakuru district,5,127067740.0,127067740.0,0.0
+transaction,district,kalaburagi district,6,121286983.0,121286983.0,0.0
+transaction,district,dharwad district,7,118951459.0,118951459.0,0.0
+transaction,district,kolar district,8,100222275.0,100222275.0,0.0
+transaction,district,vijayapura district,9,98492191.0,98492191.0,0.0
+transaction,district,hassan district,10,88081824.0,88081824.0,0.0
+transaction,district,ernakulam district,1,53710581.0,53710581.0,0.0
+transaction,district,malappuram district,2,33828704.0,33828704.0,0.0
+transaction,district,kozhikode district,3,33385313.0,33385313.0,0.0
+transaction,district,thiruvananthapuram district,4,29708347.0,29708347.0,0.0
+transaction,district,kannur district,5,23650060.0,23650060.0,0.0
+transaction,district,thrissur district,6,20261573.0,20261573.0,0.0
+transaction,district,palakkad district,7,17712733.0,17712733.0,0.0
+transaction,district,kollam district,8,17340785.0,17340785.0,0.0
+transaction,district,alappuzha district,9,14056562.0,14056562.0,0.0
+transaction,district,kottayam district,10,12928740.0,12928740.0,0.0
+transaction,district,leh ladakh district,1,6775664.0,6775664.0,0.0
+transaction,district,kargil district,2,2481761.0,2481761.0,0.0
+transaction,district,lakshadweep district,1,371196.0,371196.0,0.0
+transaction,district,indore district,1,339895092.0,339895092.0,0.0
+transaction,district,bhopal district,2,230703048.0,230703048.0,0.0
+transaction,district,gwalior district,3,100545755.0,100545755.0,0.0
+transaction,district,ujjain district,4,92566816.0,92566816.0,0.0
+transaction,district,jabalpur district,5,76408578.0,76408578.0,0.0
+transaction,district,dhar district,6,74462317.0,74462317.0,0.0
+transaction,district,dewas district,7,58935467.0,58935467.0,0.0
+transaction,district,sagar district,8,51924904.0,51924904.0,0.0
+transaction,district,sehore district,9,48550426.0,48550426.0,0.0
+transaction,district,rajgarh district,10,46547793.0,46547793.0,0.0
+transaction,district,pune district,1,1190115541.0,1190115541.0,0.0
+transaction,district,thane district,2,346477174.0,346477174.0,0.0
+transaction,district,nashik district,3,326726159.0,326726159.0,0.0
+transaction,district,mumbai suburban district,4,281998060.0,281998060.0,0.0
+transaction,district,chhatrapati sambhaji nagar district,5,277774357.0,277774357.0,0.0
+transaction,district,solapur district,6,234327059.0,234327059.0,0.0
+transaction,district,nagpur district,7,229616391.0,229616391.0,0.0
+transaction,district,ahilyanagar district,8,222959472.0,222959472.0,0.0
+transaction,district,raigad district,9,132572113.0,132572113.0,0.0
+transaction,district,nanded district,10,131031097.0,131031097.0,0.0
+transaction,district,imphal west district,1,3117269.0,3117269.0,0.0
+transaction,district,imphal east district,2,1728134.0,1728134.0,0.0
+transaction,district,thoubal district,3,1132307.0,1132307.0,0.0
+transaction,district,bishnupur district,4,864524.0,864524.0,0.0
+transaction,district,churachandpur district,5,853637.0,853637.0,0.0
+transaction,district,jiribam district,6,558399.0,558399.0,0.0
+transaction,district,kangpokpi district,7,529270.0,529270.0,0.0
+transaction,district,senapati district,8,363888.0,363888.0,0.0
+transaction,district,kakching district,9,304958.0,304958.0,0.0
+transaction,district,ukhrul district,10,275269.0,275269.0,0.0
+transaction,district,east khasi hills district,1,6655012.0,6655012.0,0.0
+transaction,district,west garo hills district,2,6421154.0,6421154.0,0.0
+transaction,district,ri bhoi district,3,2774685.0,2774685.0,0.0
+transaction,district,east jaintia hills district,4,1764638.0,1764638.0,0.0
+transaction,district,west jaintia hills district,5,1549797.0,1549797.0,0.0
+transaction,district,south west garo hills district,6,951488.0,951488.0,0.0
+transaction,district,north garo hills district,7,770247.0,770247.0,0.0
+transaction,district,east garo hills district,8,618280.0,618280.0,0.0
+transaction,district,south garo hills district,9,429334.0,429334.0,0.0
+transaction,district,west khasi hills district,10,241022.0,241022.0,0.0
+transaction,district,aizawl district,1,2457520.0,2457520.0,0.0
+transaction,district,kolasib district,2,487571.0,487571.0,0.0
+transaction,district,lunglei district,3,407700.0,407700.0,0.0
+transaction,district,lawngtlai district,4,398954.0,398954.0,0.0
+transaction,district,mamit district,5,265443.0,265443.0,0.0
+transaction,district,siaha district,6,210135.0,210135.0,0.0
+transaction,district,serchhip district,7,151482.0,151482.0,0.0
+transaction,district,champhai district,8,100662.0,100662.0,0.0
+transaction,district,saitual district,9,68262.0,68262.0,0.0
+transaction,district,hnahthial district,10,42012.0,42012.0,0.0
+transaction,district,dimapur district,1,4967829.0,4967829.0,0.0
+transaction,district,chumoukedima district,2,2459057.0,2459057.0,0.0
+transaction,district,kohima district,3,1834641.0,1834641.0,0.0
+transaction,district,mon district,4,770026.0,770026.0,0.0
+transaction,district,mokokchung district,5,618890.0,618890.0,0.0
+transaction,district,wokha district,6,344212.0,344212.0,0.0
+transaction,district,tuensang district,7,308411.0,308411.0,0.0
+transaction,district,peren district,8,234914.0,234914.0,0.0
+transaction,district,zunheboto district,9,184103.0,184103.0,0.0
+transaction,district,phek district,10,170492.0,170492.0,0.0
+transaction,district,khordha district,1,304619745.0,304619745.0,0.0
+transaction,district,cuttack district,2,129280852.0,129280852.0,0.0
+transaction,district,ganjam district,3,103810532.0,103810532.0,0.0
+transaction,district,jajpur district,4,82165322.0,82165322.0,0.0
+transaction,district,puri district,5,74152838.0,74152838.0,0.0
+transaction,district,balasore district,6,70787250.0,70787250.0,0.0
+transaction,district,sundargarh district,7,64723458.0,64723458.0,0.0
+transaction,district,kendujhar district,8,55567166.0,55567166.0,0.0
+transaction,district,bhadrak district,9,54814334.0,54814334.0,0.0
+transaction,district,angul district,10,51937142.0,51937142.0,0.0
+transaction,district,puducherry district,1,15606710.0,15606710.0,0.0
+transaction,district,yanam district,2,2706255.0,2706255.0,0.0
+transaction,district,karaikal district,3,1821128.0,1821128.0,0.0
+transaction,district,mahe district,4,537816.0,537816.0,0.0
+transaction,district,ludhiana district,1,60025670.0,60025670.0,0.0
+transaction,district,sas nagar district,2,46199012.0,46199012.0,0.0
+transaction,district,amritsar district,3,23249586.0,23249586.0,0.0
+transaction,district,jalandhar district,4,20981567.0,20981567.0,0.0
+transaction,district,patiala district,5,18047391.0,18047391.0,0.0
+transaction,district,bathinda district,6,13099461.0,13099461.0,0.0
+transaction,district,kapurthala district,7,10609846.0,10609846.0,0.0
+transaction,district,hoshiarpur district,8,9789677.0,9789677.0,0.0
+transaction,district,gurdaspur district,9,9751226.0,9751226.0,0.0
+transaction,district,fazilka district,10,8765617.0,8765617.0,0.0
+transaction,district,jaipur district,1,637259898.0,637259898.0,0.0
+transaction,district,jodhpur district,2,136439834.0,136439834.0,0.0
+transaction,district,bhilwara district,3,104898430.0,104898430.0,0.0
+transaction,district,ajmer district,4,100906421.0,100906421.0,0.0
+transaction,district,sikar district,5,100642547.0,100642547.0,0.0
+transaction,district,kota district,6,99833807.0,99833807.0,0.0
+transaction,district,bikaner district,7,77321307.0,77321307.0,0.0
+transaction,district,alwar district,8,74083150.0,74083150.0,0.0
+transaction,district,udaipur district,9,71477414.0,71477414.0,0.0
+transaction,district,sri ganganagar district,10,61808283.0,61808283.0,0.0
+transaction,district,gangtok district,1,7028410.0,7028410.0,0.0
+transaction,district,namchi district,2,2590504.0,2590504.0,0.0
+transaction,district,pakyong district,3,2197973.0,2197973.0,0.0
+transaction,district,mangan district,4,1242933.0,1242933.0,0.0
+transaction,district,gyalshing district,5,1119535.0,1119535.0,0.0
+transaction,district,soreng district,6,776889.0,776889.0,0.0
+transaction,district,chennai district,1,179679932.0,179679932.0,0.0
+transaction,district,chengalpattu district,2,82177962.0,82177962.0,0.0
+transaction,district,coimbatore district,3,79944035.0,79944035.0,0.0
+transaction,district,krishnagiri district,4,73564258.0,73564258.0,0.0
+transaction,district,tiruppur district,5,61845424.0,61845424.0,0.0
+transaction,district,tiruvallur district,6,59754761.0,59754761.0,0.0
+transaction,district,salem district,7,45190578.0,45190578.0,0.0
+transaction,district,kancheepuram district,8,31446921.0,31446921.0,0.0
+transaction,district,dharmapuri district,9,30627477.0,30627477.0,0.0
+transaction,district,madurai district,10,29998831.0,29998831.0,0.0
+transaction,district,rangareddy district,1,845329674.0,845329674.0,0.0
+transaction,district,medchal malkajgiri district,2,759040841.0,759040841.0,0.0
+transaction,district,hyderabad district,3,572092204.0,572092204.0,0.0
+transaction,district,sangareddy district,4,199983054.0,199983054.0,0.0
+transaction,district,nalgonda district,5,105596264.0,105596264.0,0.0
+transaction,district,khammam district,6,97870411.0,97870411.0,0.0
+transaction,district,nizamabad district,7,95166828.0,95166828.0,0.0
+transaction,district,hanumakonda district,8,92268996.0,92268996.0,0.0
+transaction,district,karimnagar district,9,85576688.0,85576688.0,0.0
+transaction,district,siddipet district,10,73789970.0,73789970.0,0.0
+transaction,district,west tripura district,1,9674111.0,9674111.0,0.0
+transaction,district,north tripura district,2,3562235.0,3562235.0,0.0
+transaction,district,gomati district,3,1849515.0,1849515.0,0.0
+transaction,district,south tripura district,4,1793135.0,1793135.0,0.0
+transaction,district,dhalai district,5,1672139.0,1672139.0,0.0
+transaction,district,sepahijala district,6,1664679.0,1664679.0,0.0
+transaction,district,unakoti district,7,1633398.0,1633398.0,0.0
+transaction,district,khowai district,8,1013782.0,1013782.0,0.0
+transaction,district,gautambuddha nagar district,1,431415785.0,431415785.0,0.0
+transaction,district,ghaziabad district,2,205969183.0,205969183.0,0.0
+transaction,district,lucknow district,3,192163913.0,192163913.0,0.0
+transaction,district,prayagraj district,4,112729000.0,112729000.0,0.0
+transaction,district,agra district,5,109610679.0,109610679.0,0.0
+transaction,district,varanasi district,6,92690252.0,92690252.0,0.0
+transaction,district,mathura district,7,90335602.0,90335602.0,0.0
+transaction,district,meerut district,8,86313793.0,86313793.0,0.0
+transaction,district,gorakhpur district,9,84223276.0,84223276.0,0.0
+transaction,district,kanpur nagar district,10,82570995.0,82570995.0,0.0
+transaction,district,dehradun district,1,77212838.0,77212838.0,0.0
+transaction,district,haridwar district,2,64545515.0,64545515.0,0.0
+transaction,district,udham singh nagar district,3,43576307.0,43576307.0,0.0
+transaction,district,nainital district,4,21564039.0,21564039.0,0.0
+transaction,district,tehri garhwal district,5,9376523.0,9376523.0,0.0
+transaction,district,pauri garhwal district,6,7748054.0,7748054.0,0.0
+transaction,district,chamoli district,7,4129071.0,4129071.0,0.0
+transaction,district,rudraprayag district,8,4124958.0,4124958.0,0.0
+transaction,district,almora district,9,4086066.0,4086066.0,0.0
+transaction,district,pithoragarh district,10,3890802.0,3890802.0,0.0
+transaction,district,north twenty four parganas district,1,270929160.0,270929160.0,0.0
+transaction,district,kolkata district,2,178593980.0,178593980.0,0.0
+transaction,district,murshidabad district,3,137557474.0,137557474.0,0.0
+transaction,district,south twenty four parganas district,4,118227823.0,118227823.0,0.0
+transaction,district,malda district,5,100728885.0,100728885.0,0.0
+transaction,district,purba medinipur district,6,98690655.0,98690655.0,0.0
+transaction,district,howrah district,7,97633524.0,97633524.0,0.0
+transaction,district,nadia district,8,94303859.0,94303859.0,0.0
+transaction,district,hooghly district,9,87725602.0,87725602.0,0.0
+transaction,district,paschim medinipur district,10,83507774.0,83507774.0,0.0
+user,state,uttar pradesh,1,90563992.0,90563992.0,0.0
+user,state,maharashtra,2,84075442.0,84075442.0,0.0
+user,state,karnataka,3,52534800.0,52534800.0,0.0
+user,state,bihar,4,44813491.0,44813491.0,0.0
+user,state,rajasthan,5,43692290.0,43692290.0,0.0
+user,state,west bengal,6,43272502.0,43272502.0,0.0
+user,state,tamil nadu,7,40264046.0,40264046.0,0.0
+user,state,madhya pradesh,8,40093377.0,40093377.0,0.0
+user,state,telangana,9,36479877.0,36479877.0,0.0
+user,state,gujarat,10,36083882.0,36083882.0,0.0
+user,district,bengaluru urban district,1,20543058.0,20543058.0,0.0
+user,district,pune district,2,14753740.0,14753740.0,0.0
+user,district,thane district,3,8346491.0,8346491.0,0.0
+user,district,jaipur district,4,7999367.0,7999367.0,0.0
+user,district,mumbai suburban district,5,7625449.0,7625449.0,0.0
+user,district,rangareddy district,6,7229570.0,7229570.0,0.0
+user,district,ahmedabad district,7,6724772.0,6724772.0,0.0
+user,district,medchal malkajgiri district,8,6313836.0,6313836.0,0.0
+user,district,chennai district,9,6215686.0,6215686.0,0.0
+user,district,north twenty four parganas district,10,6080783.0,6080783.0,0.0
+user,district,south andaman district,1,180817.0,180817.0,0.0
+user,district,north and middle andaman district,2,30008.0,30008.0,0.0
+user,district,nicobar district,3,9934.0,9934.0,0.0
+user,district,visakhapatnam district,1,2800236.0,2800236.0,0.0
+user,district,ntr district,2,2258324.0,2258324.0,0.0
+user,district,tirupati district,3,2219362.0,2219362.0,0.0
+user,district,guntur district,4,2002926.0,2002926.0,0.0
+user,district,sri potti sriramulu nellore district,5,1729942.0,1729942.0,0.0
+user,district,ananthapuramu district,6,1555974.0,1555974.0,0.0
+user,district,kakinada district,7,1518007.0,1518007.0,0.0
+user,district,kurnool district,8,1445853.0,1445853.0,0.0
+user,district,ysr kadapa district,9,1407575.0,1407575.0,0.0
+user,district,prakasam district,10,1391582.0,1391582.0,0.0
+user,district,itanagar capital complex district,1,229815.0,229815.0,0.0
+user,district,papum pare district,2,72310.0,72310.0,0.0
+user,district,east siang district,3,71075.0,71075.0,0.0
+user,district,west kameng district,4,67363.0,67363.0,0.0
+user,district,changlang district,5,65944.0,65944.0,0.0
+user,district,namsai district,6,53954.0,53954.0,0.0
+user,district,west siang district,7,42005.0,42005.0,0.0
+user,district,tawang district,8,37510.0,37510.0,0.0
+user,district,lohit district,9,34707.0,34707.0,0.0
+user,district,lower dibang valley district,10,32326.0,32326.0,0.0
+user,district,kamrup metropolitan district,1,1676886.0,1676886.0,0.0
+user,district,nagaon district,2,813711.0,813711.0,0.0
+user,district,cachar district,3,716688.0,716688.0,0.0
+user,district,kamrup district,4,710607.0,710607.0,0.0
+user,district,dhubri district,5,704855.0,704855.0,0.0
+user,district,barpeta district,6,677950.0,677950.0,0.0
+user,district,sonitpur district,7,528844.0,528844.0,0.0
+user,district,dibrugarh district,8,518303.0,518303.0,0.0
+user,district,tinsukia district,9,488784.0,488784.0,0.0
+user,district,goalpara district,10,482678.0,482678.0,0.0
+user,district,patna district,1,4677723.0,4677723.0,0.0
+user,district,purbi champaran district,2,2309199.0,2309199.0,0.0
+user,district,muzaffarpur district,3,2261303.0,2261303.0,0.0
+user,district,gaya district,4,1850142.0,1850142.0,0.0
+user,district,pashchim champaran district,5,1743350.0,1743350.0,0.0
+user,district,samastipur district,6,1693494.0,1693494.0,0.0
+user,district,darbhanga district,7,1583605.0,1583605.0,0.0
+user,district,saran district,8,1566925.0,1566925.0,0.0
+user,district,madhubani district,9,1548198.0,1548198.0,0.0
+user,district,purnea district,10,1472576.0,1472576.0,0.0
+user,district,chandigarh district,1,829123.0,829123.0,0.0
+user,district,raipur district,1,2143139.0,2143139.0,0.0
+user,district,durg district,2,1150479.0,1150479.0,0.0
+user,district,bilaspur district,3,1094847.0,1094847.0,0.0
+user,district,raigarh district,4,721223.0,721223.0,0.0
+user,district,korba district,5,681484.0,681484.0,0.0
+user,district,surguja district,6,481559.0,481559.0,0.0
+user,district,janjgir champa district,7,476214.0,476214.0,0.0
+user,district,mahasamund district,8,450856.0,450856.0,0.0
+user,district,balodabazar bhatapara district,9,448499.0,448499.0,0.0
+user,district,rajnandgaon district,10,419103.0,419103.0,0.0
+user,district,dadra and nagar haveli district,1,423162.0,423162.0,0.0
+user,district,daman district,2,237457.0,237457.0,0.0
+user,district,diu district,3,24826.0,24826.0,0.0
+user,district,south west district,1,2807436.0,2807436.0,0.0
+user,district,south east district,2,2525338.0,2525338.0,0.0
+user,district,central district,3,2295062.0,2295062.0,0.0
+user,district,west district,4,2163729.0,2163729.0,0.0
+user,district,north west district,5,2150430.0,2150430.0,0.0
+user,district,north district,6,2039167.0,2039167.0,0.0
+user,district,new delhi district,7,1776422.0,1776422.0,0.0
+user,district,south district,8,1483295.0,1483295.0,0.0
+user,district,east district,9,1410783.0,1410783.0,0.0
+user,district,shahdara district,10,1370880.0,1370880.0,0.0
+user,district,north goa district,1,722076.0,722076.0,0.0
+user,district,south goa district,2,625864.0,625864.0,0.0
+user,district,ahmedabad district,1,6724772.0,6724772.0,0.0
+user,district,surat district,2,5936087.0,5936087.0,0.0
+user,district,vadodara district,3,2202693.0,2202693.0,0.0
+user,district,rajkot district,4,1844876.0,1844876.0,0.0
+user,district,kachchh district,5,1507864.0,1507864.0,0.0
+user,district,gandhinagar district,6,1507310.0,1507310.0,0.0
+user,district,bharuch district,7,1267931.0,1267931.0,0.0
+user,district,valsad district,8,1252554.0,1252554.0,0.0
+user,district,mahesana district,9,1174556.0,1174556.0,0.0
+user,district,bhavnagar district,10,956952.0,956952.0,0.0
+user,district,gurugram district,1,5282943.0,5282943.0,0.0
+user,district,faridabad district,2,2760927.0,2760927.0,0.0
+user,district,sonipat district,3,1337266.0,1337266.0,0.0
+user,district,hisar district,4,1127535.0,1127535.0,0.0
+user,district,panipat district,5,1103364.0,1103364.0,0.0
+user,district,rewari district,6,959217.0,959217.0,0.0
+user,district,karnal district,7,925983.0,925983.0,0.0
+user,district,jhajjar district,8,876045.0,876045.0,0.0
+user,district,nuh district,9,858037.0,858037.0,0.0
+user,district,palwal district,10,797664.0,797664.0,0.0
+user,district,solan district,1,679941.0,679941.0,0.0
+user,district,kangra district,2,678305.0,678305.0,0.0
+user,district,shimla district,3,434661.0,434661.0,0.0
+user,district,mandi district,4,378762.0,378762.0,0.0
+user,district,sirmaur district,5,286899.0,286899.0,0.0
+user,district,kullu district,6,266297.0,266297.0,0.0
+user,district,una district,7,229301.0,229301.0,0.0
+user,district,hamirpur district,8,220830.0,220830.0,0.0
+user,district,chamba district,9,182594.0,182594.0,0.0
+user,district,bilaspur district,10,162388.0,1094847.0,-932459.0
+user,district,jammu district,1,1077002.0,1077002.0,0.0
+user,district,srinagar district,2,628879.0,628879.0,0.0
+user,district,baramulla district,3,452576.0,452576.0,0.0
+user,district,anantnag district,4,396835.0,396835.0,0.0
+user,district,kupwara district,5,314641.0,314641.0,0.0
+user,district,budgam district,6,295344.0,295344.0,0.0
+user,district,kathua district,7,260377.0,260377.0,0.0
+user,district,rajouri district,8,249474.0,249474.0,0.0
+user,district,pulwama district,9,230528.0,230528.0,0.0
+user,district,udhampur district,10,229751.0,229751.0,0.0
+user,district,ranchi district,1,2376732.0,2376732.0,0.0
+user,district,dhanbad district,2,1460404.0,1460404.0,0.0
+user,district,east singhbhum district,3,1272271.0,1272271.0,0.0
+user,district,giridih district,4,1062615.0,1062615.0,0.0
+user,district,bokaro district,5,1045849.0,1045849.0,0.0
+user,district,hazaribag district,6,1040823.0,1040823.0,0.0
+user,district,deoghar district,7,942391.0,942391.0,0.0
+user,district,palamu district,8,872834.0,872834.0,0.0
+user,district,garhwa district,9,555347.0,555347.0,0.0
+user,district,ramgarh district,10,535722.0,535722.0,0.0
+user,district,bengaluru urban district,1,20543058.0,20543058.0,0.0
+user,district,belagavi district,2,2597822.0,2597822.0,0.0
+user,district,mysuru district,3,2414508.0,2414508.0,0.0
+user,district,tumakuru district,4,1670563.0,1670563.0,0.0
+user,district,dakshina kannada district,5,1572822.0,1572822.0,0.0
+user,district,bengaluru rural district,6,1550735.0,1550735.0,0.0
+user,district,dharwad district,7,1462055.0,1462055.0,0.0
+user,district,kalaburagi district,8,1442143.0,1442143.0,0.0
+user,district,vijayapura district,9,1324162.0,1324162.0,0.0
+user,district,kolar district,10,1166361.0,1166361.0,0.0
+user,district,ernakulam district,1,2553505.0,2553505.0,0.0
+user,district,malappuram district,2,1843408.0,1843408.0,0.0
+user,district,thiruvananthapuram district,3,1697961.0,1697961.0,0.0
+user,district,kozhikode district,4,1633191.0,1633191.0,0.0
+user,district,thrissur district,5,1327312.0,1327312.0,0.0
+user,district,kannur district,6,1167934.0,1167934.0,0.0
+user,district,palakkad district,7,1136377.0,1136377.0,0.0
+user,district,kollam district,8,1114869.0,1114869.0,0.0
+user,district,alappuzha district,9,910417.0,910417.0,0.0
+user,district,kottayam district,10,888447.0,888447.0,0.0
+user,district,leh ladakh district,1,177949.0,177949.0,0.0
+user,district,kargil district,2,72972.0,72972.0,0.0
+user,district,lakshadweep district,1,18419.0,18419.0,0.0
+user,district,indore district,1,4118995.0,4118995.0,0.0
+user,district,bhopal district,2,2930803.0,2930803.0,0.0
+user,district,gwalior district,3,1674749.0,1674749.0,0.0
+user,district,jabalpur district,4,1602539.0,1602539.0,0.0
+user,district,ujjain district,5,1368511.0,1368511.0,0.0
+user,district,dhar district,6,1178501.0,1178501.0,0.0
+user,district,sagar district,7,1149850.0,1149850.0,0.0
+user,district,morena district,8,883974.0,883974.0,0.0
+user,district,chhindwara district,9,882155.0,882155.0,0.0
+user,district,dewas district,10,865214.0,865214.0,0.0
+user,district,pune district,1,14753740.0,14753740.0,0.0
+user,district,thane district,2,8346491.0,8346491.0,0.0
+user,district,mumbai suburban district,3,7625449.0,7625449.0,0.0
+user,district,nashik district,4,4715835.0,4715835.0,0.0
+user,district,nagpur district,5,4040766.0,4040766.0,0.0
+user,district,chhatrapati sambhaji nagar district,6,3285314.0,3285314.0,0.0
+user,district,ahilyanagar district,7,3056663.0,3056663.0,0.0
+user,district,mumbai district,8,2820660.0,2820660.0,0.0
+user,district,palghar district,9,2729334.0,2729334.0,0.0
+user,district,solapur district,10,2688732.0,2688732.0,0.0
+user,district,imphal west district,1,250480.0,250480.0,0.0
+user,district,imphal east district,2,152751.0,152751.0,0.0
+user,district,thoubal district,3,121356.0,121356.0,0.0
+user,district,bishnupur district,4,74212.0,74212.0,0.0
+user,district,churachandpur district,5,65041.0,65041.0,0.0
+user,district,kakching district,6,33406.0,33406.0,0.0
+user,district,kangpokpi district,7,31832.0,31832.0,0.0
+user,district,senapati district,8,26306.0,26306.0,0.0
+user,district,ukhrul district,9,23605.0,23605.0,0.0
+user,district,jiribam district,10,19461.0,19461.0,0.0
+user,district,east khasi hills district,1,253230.0,253230.0,0.0
+user,district,west garo hills district,2,198200.0,198200.0,0.0
+user,district,ri bhoi district,3,77873.0,77873.0,0.0
+user,district,east jaintia hills district,4,51614.0,51614.0,0.0
+user,district,south west garo hills district,5,49696.0,49696.0,0.0
+user,district,west jaintia hills district,6,43171.0,43171.0,0.0
+user,district,north garo hills district,7,42420.0,42420.0,0.0
+user,district,east garo hills district,8,38695.0,38695.0,0.0
+user,district,south garo hills district,9,30453.0,30453.0,0.0
+user,district,west khasi hills district,10,17274.0,17274.0,0.0
+user,district,aizawl district,1,164163.0,164163.0,0.0
+user,district,lunglei district,2,38804.0,38804.0,0.0
+user,district,lawngtlai district,3,38269.0,38269.0,0.0
+user,district,kolasib district,4,27161.0,27161.0,0.0
+user,district,mamit district,5,23308.0,23308.0,0.0
+user,district,champhai district,6,13914.0,13914.0,0.0
+user,district,serchhip district,7,13472.0,13472.0,0.0
+user,district,siaha district,8,13204.0,13204.0,0.0
+user,district,saitual district,9,6864.0,6864.0,0.0
+user,district,khawzawl district,10,5181.0,5181.0,0.0
+user,district,dimapur district,1,183603.0,183603.0,0.0
+user,district,chumoukedima district,2,104347.0,104347.0,0.0
+user,district,kohima district,3,98267.0,98267.0,0.0
+user,district,mon district,4,44304.0,44304.0,0.0
+user,district,mokokchung district,5,40232.0,40232.0,0.0
+user,district,wokha district,6,24100.0,24100.0,0.0
+user,district,tuensang district,7,22132.0,22132.0,0.0
+user,district,peren district,8,17052.0,17052.0,0.0
+user,district,zunheboto district,9,16367.0,16367.0,0.0
+user,district,phek district,10,15007.0,15007.0,0.0
+user,district,khordha district,1,3062384.0,3062384.0,0.0
+user,district,cuttack district,2,1711793.0,1711793.0,0.0
+user,district,ganjam district,3,1688000.0,1688000.0,0.0
+user,district,balasore district,4,1217410.0,1217410.0,0.0
+user,district,sundargarh district,5,1180407.0,1180407.0,0.0
+user,district,jajpur district,6,1078499.0,1078499.0,0.0
+user,district,puri district,7,968686.0,968686.0,0.0
+user,district,mayurbhanj district,8,897828.0,897828.0,0.0
+user,district,kendujhar district,9,863006.0,863006.0,0.0
+user,district,bhadrak district,10,794945.0,794945.0,0.0
+user,district,puducherry district,1,585100.0,585100.0,0.0
+user,district,karaikal district,2,92000.0,92000.0,0.0
+user,district,yanam district,3,24897.0,24897.0,0.0
+user,district,mahe district,4,21566.0,21566.0,0.0
+user,district,ludhiana district,1,2834380.0,2834380.0,0.0
+user,district,sas nagar district,2,1555702.0,1555702.0,0.0
+user,district,amritsar district,3,1219911.0,1219911.0,0.0
+user,district,jalandhar district,4,1105536.0,1105536.0,0.0
+user,district,patiala district,5,962685.0,962685.0,0.0
+user,district,bathinda district,6,652707.0,652707.0,0.0
+user,district,hoshiarpur district,7,566617.0,566617.0,0.0
+user,district,gurdaspur district,8,538763.0,538763.0,0.0
+user,district,fazilka district,9,502467.0,502467.0,0.0
+user,district,sangrur district,10,437953.0,437953.0,0.0
+user,district,jaipur district,1,7999367.0,7999367.0,0.0
+user,district,jodhpur district,2,2341306.0,2341306.0,0.0
+user,district,sikar district,3,1831450.0,1831450.0,0.0
+user,district,kota district,4,1566004.0,1566004.0,0.0
+user,district,bikaner district,5,1507919.0,1507919.0,0.0
+user,district,bhilwara district,6,1480816.0,1480816.0,0.0
+user,district,ajmer district,7,1477232.0,1477232.0,0.0
+user,district,udaipur district,8,1439898.0,1439898.0,0.0
+user,district,alwar district,9,1286894.0,1286894.0,0.0
+user,district,jhunjhunu district,10,1242437.0,1242437.0,0.0
+user,district,gangtok district,1,178569.0,178569.0,0.0
+user,district,namchi district,2,76043.0,76043.0,0.0
+user,district,pakyong district,3,61769.0,61769.0,0.0
+user,district,gyalshing district,4,34405.0,34405.0,0.0
+user,district,mangan district,5,32027.0,32027.0,0.0
+user,district,soreng district,6,24290.0,24290.0,0.0
+user,district,chennai district,1,6215686.0,6215686.0,0.0
+user,district,coimbatore district,2,3153601.0,3153601.0,0.0
+user,district,chengalpattu district,3,2706058.0,2706058.0,0.0
+user,district,tiruppur district,4,2018773.0,2018773.0,0.0
+user,district,tiruvallur district,5,1997839.0,1997839.0,0.0
+user,district,salem district,6,1763372.0,1763372.0,0.0
+user,district,krishnagiri district,7,1558111.0,1558111.0,0.0
+user,district,madurai district,8,1497042.0,1497042.0,0.0
+user,district,tiruchirappalli district,9,1242623.0,1242623.0,0.0
+user,district,erode district,10,1135364.0,1135364.0,0.0
+user,district,rangareddy district,1,7229570.0,7229570.0,0.0
+user,district,medchal malkajgiri district,2,6313836.0,6313836.0,0.0
+user,district,hyderabad district,3,5840094.0,5840094.0,0.0
+user,district,sangareddy district,4,1849509.0,1849509.0,0.0
+user,district,nizamabad district,5,1064071.0,1064071.0,0.0
+user,district,nalgonda district,6,988045.0,988045.0,0.0
+user,district,khammam district,7,954846.0,954846.0,0.0
+user,district,karimnagar district,8,851085.0,851085.0,0.0
+user,district,hanumakonda district,9,801280.0,801280.0,0.0
+user,district,bhadradri kothagudem district,10,706875.0,706875.0,0.0
+user,district,west tripura district,1,442037.0,442037.0,0.0
+user,district,north tripura district,2,142104.0,142104.0,0.0
+user,district,gomati district,3,129970.0,129970.0,0.0
+user,district,sepahijala district,4,121938.0,121938.0,0.0
+user,district,south tripura district,5,120944.0,120944.0,0.0
+user,district,dhalai district,6,115534.0,115534.0,0.0
+user,district,unakoti district,7,89899.0,89899.0,0.0
+user,district,khowai district,8,79657.0,79657.0,0.0
+user,district,gautambuddha nagar district,1,5609621.0,5609621.0,0.0
+user,district,lucknow district,2,4467992.0,4467992.0,0.0
+user,district,ghaziabad district,3,4061254.0,4061254.0,0.0
+user,district,prayagraj district,4,2902034.0,2902034.0,0.0
+user,district,agra district,5,2675497.0,2675497.0,0.0
+user,district,kanpur nagar district,6,2597690.0,2597690.0,0.0
+user,district,varanasi district,7,2544739.0,2544739.0,0.0
+user,district,gorakhpur district,8,2244276.0,2244276.0,0.0
+user,district,bareilly district,9,2011083.0,2011083.0,0.0
+user,district,meerut district,10,1999429.0,1999429.0,0.0
+user,district,dehradun district,1,1944680.0,1944680.0,0.0
+user,district,haridwar district,2,1508985.0,1508985.0,0.0
+user,district,udham singh nagar district,3,1249806.0,1249806.0,0.0
+user,district,nainital district,4,653240.0,653240.0,0.0
+user,district,pauri garhwal district,5,265938.0,265938.0,0.0
+user,district,tehri garhwal district,6,243271.0,243271.0,0.0
+user,district,almora district,7,180992.0,180992.0,0.0
+user,district,pithoragarh district,8,172416.0,172416.0,0.0
+user,district,chamoli district,9,145515.0,145515.0,0.0
+user,district,uttarkashi district,10,117001.0,117001.0,0.0
+user,district,north twenty four parganas district,1,6080783.0,6080783.0,0.0
+user,district,kolkata district,2,3957483.0,3957483.0,0.0
+user,district,south twenty four parganas district,3,3352814.0,3352814.0,0.0
+user,district,murshidabad district,4,3131835.0,3131835.0,0.0
+user,district,howrah district,5,2608014.0,2608014.0,0.0
+user,district,hooghly district,6,2429162.0,2429162.0,0.0
+user,district,nadia district,7,2331051.0,2331051.0,0.0
+user,district,purba medinipur district,8,2152939.0,2152939.0,0.0
+user,district,paschim medinipur district,9,1918896.0,1918896.0,0.0
+user,district,malda district,10,1861790.0,1861790.0,0.0
+merchant,state,uttar pradesh,1,7866204.0,7866204.0,0.0
+merchant,state,maharashtra,2,6113793.0,6113793.0,0.0
+merchant,state,west bengal,3,3631496.0,3631496.0,0.0
+merchant,state,rajasthan,4,3314270.0,3314270.0,0.0
+merchant,state,karnataka,5,3305459.0,3305459.0,0.0
+merchant,state,madhya pradesh,6,3144386.0,3144386.0,0.0
+merchant,state,bihar,7,3076811.0,3076811.0,0.0
+merchant,state,telangana,8,2481953.0,2481953.0,0.0
+merchant,state,tamil nadu,9,2358819.0,2358819.0,0.0
+merchant,state,gujarat,10,2136458.0,2136458.0,0.0
+merchant,district,bengaluru urban district,1,1517644.0,1517644.0,0.0
+merchant,district,pune district,2,1261805.0,1261805.0,0.0
+merchant,district,jaipur district,3,813696.0,813696.0,0.0
+merchant,district,mumbai suburban district,4,749720.0,749720.0,0.0
+merchant,district,thane district,5,741350.0,741350.0,0.0
+merchant,district,north twenty four parganas district,6,526367.0,526367.0,0.0
+merchant,district,ahmedabad district,7,515128.0,515128.0,0.0
+merchant,district,medchal malkajgiri district,8,455298.0,455298.0,0.0
+merchant,district,rangareddy district,9,452117.0,452117.0,0.0
+merchant,district,hyderabad district,10,433462.0,433462.0,0.0
+merchant,district,south andaman district,1,5317.0,5317.0,0.0
+merchant,district,north and middle andaman district,2,444.0,444.0,0.0
+merchant,district,nicobar district,3,28.0,28.0,0.0
+merchant,district,visakhapatnam district,1,213703.0,213703.0,0.0
+merchant,district,ntr district,2,155490.0,155490.0,0.0
+merchant,district,guntur district,3,132072.0,132072.0,0.0
+merchant,district,tirupati district,4,118910.0,118910.0,0.0
+merchant,district,ananthapuramu district,5,108540.0,108540.0,0.0
+merchant,district,kurnool district,6,96636.0,96636.0,0.0
+merchant,district,kakinada district,7,94093.0,94093.0,0.0
+merchant,district,sri potti sriramulu nellore district,8,93583.0,93583.0,0.0
+merchant,district,prakasam district,9,87194.0,87194.0,0.0
+merchant,district,ysr kadapa district,10,79060.0,79060.0,0.0
+merchant,district,itanagar capital complex district,1,13506.0,13506.0,0.0
+merchant,district,papum pare district,2,5026.0,5026.0,0.0
+merchant,district,east siang district,3,3200.0,3200.0,0.0
+merchant,district,west kameng district,4,2834.0,2834.0,0.0
+merchant,district,east kameng district,5,1481.0,1481.0,0.0
+merchant,district,changlang district,6,1255.0,1255.0,0.0
+merchant,district,upper subansiri district,7,1035.0,1035.0,0.0
+merchant,district,lower subansiri district,8,866.0,866.0,0.0
+merchant,district,west siang district,9,860.0,860.0,0.0
+merchant,district,lower dibang valley district,10,710.0,710.0,0.0
+merchant,district,kamrup metropolitan district,1,132725.0,132725.0,0.0
+merchant,district,barpeta district,2,67370.0,67370.0,0.0
+merchant,district,dhubri district,3,63485.0,63485.0,0.0
+merchant,district,nagaon district,4,55055.0,55055.0,0.0
+merchant,district,kamrup district,5,53444.0,53444.0,0.0
+merchant,district,cachar district,6,43480.0,43480.0,0.0
+merchant,district,sonitpur district,7,37276.0,37276.0,0.0
+merchant,district,goalpara district,8,37138.0,37138.0,0.0
+merchant,district,bongaigaon district,9,36579.0,36579.0,0.0
+merchant,district,darrang district,10,35618.0,35618.0,0.0
+merchant,district,patna district,1,268226.0,268226.0,0.0
+merchant,district,purbi champaran district,2,165992.0,165992.0,0.0
+merchant,district,muzaffarpur district,3,152204.0,152204.0,0.0
+merchant,district,samastipur district,4,133736.0,133736.0,0.0
+merchant,district,pashchim champaran district,5,132309.0,132309.0,0.0
+merchant,district,saran district,6,130370.0,130370.0,0.0
+merchant,district,madhubani district,7,112605.0,112605.0,0.0
+merchant,district,darbhanga district,8,108685.0,108685.0,0.0
+merchant,district,vaishali district,9,105317.0,105317.0,0.0
+merchant,district,gaya district,10,104785.0,104785.0,0.0
+merchant,district,chandigarh district,1,64346.0,64346.0,0.0
+merchant,district,raipur district,1,139909.0,139909.0,0.0
+merchant,district,durg district,2,103081.0,103081.0,0.0
+merchant,district,bilaspur district,3,58872.0,58872.0,0.0
+merchant,district,korba district,4,33599.0,33599.0,0.0
+merchant,district,mahasamund district,5,31122.0,31122.0,0.0
+merchant,district,raigarh district,6,29404.0,29404.0,0.0
+merchant,district,janjgir champa district,7,25851.0,25851.0,0.0
+merchant,district,balodabazar bhatapara district,8,24256.0,24256.0,0.0
+merchant,district,surguja district,9,23910.0,23910.0,0.0
+merchant,district,sakti district,10,20186.0,20186.0,0.0
+merchant,district,dadra and nagar haveli district,1,17263.0,17263.0,0.0
+merchant,district,daman district,2,9624.0,9624.0,0.0
+merchant,district,diu district,3,1105.0,1105.0,0.0
+merchant,district,south east district,1,284668.0,284668.0,0.0
+merchant,district,south west district,2,254998.0,254998.0,0.0
+merchant,district,central district,3,209427.0,209427.0,0.0
+merchant,district,north west district,4,178617.0,178617.0,0.0
+merchant,district,west district,5,177715.0,177715.0,0.0
+merchant,district,north district,6,145465.0,145465.0,0.0
+merchant,district,east district,7,139256.0,139256.0,0.0
+merchant,district,south district,8,132581.0,132581.0,0.0
+merchant,district,new delhi district,9,127391.0,127391.0,0.0
+merchant,district,shahdara district,10,123302.0,123302.0,0.0
+merchant,district,north goa district,1,20847.0,20847.0,0.0
+merchant,district,south goa district,2,15557.0,15557.0,0.0
+merchant,district,ahmedabad district,1,515128.0,515128.0,0.0
+merchant,district,surat district,2,396519.0,396519.0,0.0
+merchant,district,vadodara district,3,149674.0,149674.0,0.0
+merchant,district,rajkot district,4,115528.0,115528.0,0.0
+merchant,district,gandhinagar district,5,81825.0,81825.0,0.0
+merchant,district,bhavnagar district,6,74999.0,74999.0,0.0
+merchant,district,kachchh district,7,60486.0,60486.0,0.0
+merchant,district,mahesana district,8,56740.0,56740.0,0.0
+merchant,district,bharuch district,9,55060.0,55060.0,0.0
+merchant,district,banaskantha district,10,54340.0,54340.0,0.0
+merchant,district,gurugram district,1,357594.0,357594.0,0.0
+merchant,district,faridabad district,2,296168.0,296168.0,0.0
+merchant,district,hisar district,3,97843.0,97843.0,0.0
+merchant,district,palwal district,4,81486.0,81486.0,0.0
+merchant,district,nuh district,5,77842.0,77842.0,0.0
+merchant,district,karnal district,6,74492.0,74492.0,0.0
+merchant,district,panipat district,7,71025.0,71025.0,0.0
+merchant,district,sonipat district,8,70723.0,70723.0,0.0
+merchant,district,kaithal district,9,55360.0,55360.0,0.0
+merchant,district,kurukshetra district,10,53559.0,53559.0,0.0
+merchant,district,kangra district,1,35775.0,35775.0,0.0
+merchant,district,solan district,2,26040.0,26040.0,0.0
+merchant,district,mandi district,3,15444.0,15444.0,0.0
+merchant,district,kullu district,4,15362.0,15362.0,0.0
+merchant,district,una district,5,14351.0,14351.0,0.0
+merchant,district,hamirpur district,6,13790.0,13790.0,0.0
+merchant,district,sirmaur district,7,10545.0,10545.0,0.0
+merchant,district,shimla district,8,9559.0,9559.0,0.0
+merchant,district,chamba district,9,7476.0,7476.0,0.0
+merchant,district,bilaspur district,10,5355.0,58872.0,-53517.0
+merchant,district,jammu district,1,66318.0,66318.0,0.0
+merchant,district,srinagar district,2,44070.0,44070.0,0.0
+merchant,district,baramulla district,3,40699.0,40699.0,0.0
+merchant,district,anantnag district,4,38705.0,38705.0,0.0
+merchant,district,kupwara district,5,24191.0,24191.0,0.0
+merchant,district,kulgam district,6,15825.0,15825.0,0.0
+merchant,district,budgam district,7,15558.0,15558.0,0.0
+merchant,district,samba district,8,13915.0,13915.0,0.0
+merchant,district,rajouri district,9,13542.0,13542.0,0.0
+merchant,district,bandipore district,10,12141.0,12141.0,0.0
+merchant,district,ranchi district,1,176099.0,176099.0,0.0
+merchant,district,dhanbad district,2,160903.0,160903.0,0.0
+merchant,district,east singhbhum district,3,101073.0,101073.0,0.0
+merchant,district,bokaro district,4,92190.0,92190.0,0.0
+merchant,district,hazaribag district,5,81718.0,81718.0,0.0
+merchant,district,giridih district,6,65886.0,65886.0,0.0
+merchant,district,palamu district,7,53967.0,53967.0,0.0
+merchant,district,deoghar district,8,47866.0,47866.0,0.0
+merchant,district,ramgarh district,9,40906.0,40906.0,0.0
+merchant,district,chatra district,10,31476.0,31476.0,0.0
+merchant,district,bengaluru urban district,1,1517644.0,1517644.0,0.0
+merchant,district,belagavi district,2,153187.0,153187.0,0.0
+merchant,district,mysuru district,3,133130.0,133130.0,0.0
+merchant,district,dharwad district,4,110356.0,110356.0,0.0
+merchant,district,tumakuru district,5,96101.0,96101.0,0.0
+merchant,district,bengaluru rural district,6,91224.0,91224.0,0.0
+merchant,district,davanagere district,7,90750.0,90750.0,0.0
+merchant,district,kalaburagi district,8,84694.0,84694.0,0.0
+merchant,district,vijayapura district,9,80472.0,80472.0,0.0
+merchant,district,shivamogga district,10,76982.0,76982.0,0.0
+merchant,district,malappuram district,1,164619.0,164619.0,0.0
+merchant,district,ernakulam district,2,143949.0,143949.0,0.0
+merchant,district,thiruvananthapuram district,3,103214.0,103214.0,0.0
+merchant,district,thrissur district,4,102993.0,102993.0,0.0
+merchant,district,kozhikode district,5,97156.0,97156.0,0.0
+merchant,district,palakkad district,6,87983.0,87983.0,0.0
+merchant,district,kollam district,7,72421.0,72421.0,0.0
+merchant,district,alappuzha district,8,68176.0,68176.0,0.0
+merchant,district,kannur district,9,66381.0,66381.0,0.0
+merchant,district,kottayam district,10,52611.0,52611.0,0.0
+merchant,district,leh ladakh district,1,1629.0,1629.0,0.0
+merchant,district,kargil district,2,1047.0,1047.0,0.0
+merchant,district,lakshadweep district,1,374.0,374.0,0.0
+merchant,district,bhopal district,1,361968.0,361968.0,0.0
+merchant,district,indore district,2,358011.0,358011.0,0.0
+merchant,district,jabalpur district,3,146620.0,146620.0,0.0
+merchant,district,gwalior district,4,131713.0,131713.0,0.0
+merchant,district,ujjain district,5,122336.0,122336.0,0.0
+merchant,district,sagar district,6,85489.0,85489.0,0.0
+merchant,district,vidisha district,7,80267.0,80267.0,0.0
+merchant,district,sehore district,8,69616.0,69616.0,0.0
+merchant,district,dhar district,9,69467.0,69467.0,0.0
+merchant,district,rewa district,10,67932.0,67932.0,0.0
+merchant,district,pune district,1,1261805.0,1261805.0,0.0
+merchant,district,mumbai suburban district,2,749720.0,749720.0,0.0
+merchant,district,thane district,3,741350.0,741350.0,0.0
+merchant,district,nashik district,4,331234.0,331234.0,0.0
+merchant,district,nagpur district,5,307247.0,307247.0,0.0
+merchant,district,palghar district,6,236136.0,236136.0,0.0
+merchant,district,chhatrapati sambhaji nagar district,7,222633.0,222633.0,0.0
+merchant,district,mumbai district,8,193713.0,193713.0,0.0
+merchant,district,ahilyanagar district,9,192869.0,192869.0,0.0
+merchant,district,solapur district,10,178647.0,178647.0,0.0
+merchant,district,imphal west district,1,12915.0,12915.0,0.0
+merchant,district,imphal east district,2,6579.0,6579.0,0.0
+merchant,district,bishnupur district,3,4865.0,4865.0,0.0
+merchant,district,thoubal district,4,4424.0,4424.0,0.0
+merchant,district,churachandpur district,5,2119.0,2119.0,0.0
+merchant,district,kakching district,6,1379.0,1379.0,0.0
+merchant,district,senapati district,7,1023.0,1023.0,0.0
+merchant,district,jiribam district,8,437.0,437.0,0.0
+merchant,district,kangpokpi district,9,228.0,228.0,0.0
+merchant,district,tengnoupal district,10,153.0,153.0,0.0
+merchant,district,west garo hills district,1,8710.0,8710.0,0.0
+merchant,district,east khasi hills district,2,6726.0,6726.0,0.0
+merchant,district,ri bhoi district,3,2935.0,2935.0,0.0
+merchant,district,east jaintia hills district,4,955.0,955.0,0.0
+merchant,district,south west garo hills district,5,734.0,734.0,0.0
+merchant,district,east garo hills district,6,633.0,633.0,0.0
+merchant,district,west jaintia hills district,7,463.0,463.0,0.0
+merchant,district,north garo hills district,8,399.0,399.0,0.0
+merchant,district,south garo hills district,9,137.0,137.0,0.0
+merchant,district,west khasi hills district,10,47.0,47.0,0.0
+merchant,district,aizawl district,1,16407.0,16407.0,0.0
+merchant,district,lunglei district,2,1559.0,1559.0,0.0
+merchant,district,kolasib district,3,1419.0,1419.0,0.0
+merchant,district,serchhip district,4,1047.0,1047.0,0.0
+merchant,district,champhai district,5,923.0,923.0,0.0
+merchant,district,mamit district,6,825.0,825.0,0.0
+merchant,district,siaha district,7,824.0,824.0,0.0
+merchant,district,lawngtlai district,8,381.0,381.0,0.0
+merchant,district,khawzawl district,9,356.0,356.0,0.0
+merchant,district,hnahthial district,10,332.0,332.0,0.0
+merchant,district,dimapur district,1,9304.0,9304.0,0.0
+merchant,district,kohima district,2,3913.0,3913.0,0.0
+merchant,district,chumoukedima district,3,3389.0,3389.0,0.0
+merchant,district,mokokchung district,4,867.0,867.0,0.0
+merchant,district,peren district,5,378.0,378.0,0.0
+merchant,district,tuensang district,6,362.0,362.0,0.0
+merchant,district,mon district,7,299.0,299.0,0.0
+merchant,district,zunheboto district,8,181.0,181.0,0.0
+merchant,district,kiphire district,9,150.0,150.0,0.0
+merchant,district,longleng district,10,123.0,123.0,0.0
+merchant,district,khordha district,1,236790.0,236790.0,0.0
+merchant,district,cuttack district,2,138121.0,138121.0,0.0
+merchant,district,ganjam district,3,115340.0,115340.0,0.0
+merchant,district,puri district,4,102056.0,102056.0,0.0
+merchant,district,balasore district,5,98662.0,98662.0,0.0
+merchant,district,bhadrak district,6,65079.0,65079.0,0.0
+merchant,district,jajpur district,7,61458.0,61458.0,0.0
+merchant,district,sundargarh district,8,59341.0,59341.0,0.0
+merchant,district,mayurbhanj district,9,46357.0,46357.0,0.0
+merchant,district,dhenkanal district,10,44485.0,44485.0,0.0
+merchant,district,puducherry district,1,40844.0,40844.0,0.0
+merchant,district,karaikal district,2,8100.0,8100.0,0.0
+merchant,district,yanam district,3,1323.0,1323.0,0.0
+merchant,district,mahe district,4,1032.0,1032.0,0.0
+merchant,district,ludhiana district,1,161319.0,161319.0,0.0
+merchant,district,amritsar district,2,100269.0,100269.0,0.0
+merchant,district,sas nagar district,3,98314.0,98314.0,0.0
+merchant,district,patiala district,4,68658.0,68658.0,0.0
+merchant,district,jalandhar district,5,66786.0,66786.0,0.0
+merchant,district,bathinda district,6,47582.0,47582.0,0.0
+merchant,district,fazilka district,7,38594.0,38594.0,0.0
+merchant,district,gurdaspur district,8,38371.0,38371.0,0.0
+merchant,district,hoshiarpur district,9,33238.0,33238.0,0.0
+merchant,district,ferozepur district,10,31154.0,31154.0,0.0
+merchant,district,jaipur district,1,813696.0,813696.0,0.0
+merchant,district,kota district,2,175128.0,175128.0,0.0
+merchant,district,jodhpur district,3,170176.0,170176.0,0.0
+merchant,district,sikar district,4,140979.0,140979.0,0.0
+merchant,district,bhilwara district,5,129896.0,129896.0,0.0
+merchant,district,ajmer district,6,119199.0,119199.0,0.0
+merchant,district,alwar district,7,100122.0,100122.0,0.0
+merchant,district,udaipur district,8,99601.0,99601.0,0.0
+merchant,district,jhunjhunu district,9,97004.0,97004.0,0.0
+merchant,district,sri ganganagar district,10,96171.0,96171.0,0.0
+merchant,district,gangtok district,1,5664.0,5664.0,0.0
+merchant,district,namchi district,2,1353.0,1353.0,0.0
+merchant,district,pakyong district,3,1066.0,1066.0,0.0
+merchant,district,gyalshing district,4,587.0,587.0,0.0
+merchant,district,soreng district,5,573.0,573.0,0.0
+merchant,district,mangan district,6,333.0,333.0,0.0
+merchant,district,chennai district,1,417360.0,417360.0,0.0
+merchant,district,coimbatore district,2,208047.0,208047.0,0.0
+merchant,district,chengalpattu district,3,130494.0,130494.0,0.0
+merchant,district,madurai district,4,110144.0,110144.0,0.0
+merchant,district,tiruppur district,5,106121.0,106121.0,0.0
+merchant,district,salem district,6,100404.0,100404.0,0.0
+merchant,district,tiruvallur district,7,80350.0,80350.0,0.0
+merchant,district,krishnagiri district,8,75543.0,75543.0,0.0
+merchant,district,tiruchirappalli district,9,70943.0,70943.0,0.0
+merchant,district,dindigul district,10,63258.0,63258.0,0.0
+merchant,district,medchal malkajgiri district,1,455298.0,455298.0,0.0
+merchant,district,rangareddy district,2,452117.0,452117.0,0.0
+merchant,district,hyderabad district,3,433462.0,433462.0,0.0
+merchant,district,sangareddy district,4,102640.0,102640.0,0.0
+merchant,district,nizamabad district,5,75876.0,75876.0,0.0
+merchant,district,hanumakonda district,6,67951.0,67951.0,0.0
+merchant,district,nalgonda district,7,66537.0,66537.0,0.0
+merchant,district,karimnagar district,8,66317.0,66317.0,0.0
+merchant,district,warangal district,9,64159.0,64159.0,0.0
+merchant,district,khammam district,10,63019.0,63019.0,0.0
+merchant,district,west tripura district,1,25048.0,25048.0,0.0
+merchant,district,south tripura district,2,6386.0,6386.0,0.0
+merchant,district,north tripura district,3,5658.0,5658.0,0.0
+merchant,district,sepahijala district,4,5579.0,5579.0,0.0
+merchant,district,gomati district,5,5347.0,5347.0,0.0
+merchant,district,dhalai district,6,2940.0,2940.0,0.0
+merchant,district,unakoti district,7,2752.0,2752.0,0.0
+merchant,district,khowai district,8,1447.0,1447.0,0.0
+merchant,district,gautambuddha nagar district,1,426703.0,426703.0,0.0
+merchant,district,lucknow district,2,425169.0,425169.0,0.0
+merchant,district,ghaziabad district,3,379016.0,379016.0,0.0
+merchant,district,prayagraj district,4,298785.0,298785.0,0.0
+merchant,district,agra district,5,224888.0,224888.0,0.0
+merchant,district,kanpur nagar district,6,221356.0,221356.0,0.0
+merchant,district,varanasi district,7,202209.0,202209.0,0.0
+merchant,district,meerut district,8,198558.0,198558.0,0.0
+merchant,district,bareilly district,9,191716.0,191716.0,0.0
+merchant,district,saharanpur district,10,178814.0,178814.0,0.0
+merchant,district,dehradun district,1,155822.0,155822.0,0.0
+merchant,district,haridwar district,2,139663.0,139663.0,0.0
+merchant,district,udham singh nagar district,3,87601.0,87601.0,0.0
+merchant,district,nainital district,4,54087.0,54087.0,0.0
+merchant,district,tehri garhwal district,5,13438.0,13438.0,0.0
+merchant,district,pauri garhwal district,6,12088.0,12088.0,0.0
+merchant,district,pithoragarh district,7,8496.0,8496.0,0.0
+merchant,district,almora district,8,6989.0,6989.0,0.0
+merchant,district,uttarkashi district,9,4027.0,4027.0,0.0
+merchant,district,chamoli district,10,3917.0,3917.0,0.0
+merchant,district,north twenty four parganas district,1,526367.0,526367.0,0.0
+merchant,district,murshidabad district,2,369999.0,369999.0,0.0
+merchant,district,kolkata district,3,313504.0,313504.0,0.0
+merchant,district,south twenty four parganas district,4,238625.0,238625.0,0.0
+merchant,district,nadia district,5,198519.0,198519.0,0.0
+merchant,district,hooghly district,6,185273.0,185273.0,0.0
+merchant,district,malda district,7,181875.0,181875.0,0.0
+merchant,district,howrah district,8,179662.0,179662.0,0.0
+merchant,district,purba bardhaman district,9,171963.0,171963.0,0.0
+merchant,district,purba medinipur district,10,166868.0,166868.0,0.0

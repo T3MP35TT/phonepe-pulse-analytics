@@ -1,0 +1,52 @@
+geography_level,geography,transaction_count,iqr_lower_limit,iqr_upper_limit
+State,maharashtra,5064451991.0,0,3935718226.25
+State,karnataka,4491711923.0,0,3935718226.25
+District,bengaluru urban district (karnataka),2113433404.0,0,131586860.75
+District,pune district (maharashtra),1190115541.0,0,131586860.75
+District,rangareddy district (telangana),845329674.0,0,131586860.75
+District,medchal malkajgiri district (telangana),759040841.0,0,131586860.75
+District,jaipur district (rajasthan),637259898.0,0,131586860.75
+District,hyderabad district (telangana),572092204.0,0,131586860.75
+District,gautambuddha nagar district (uttar pradesh),431415785.0,0,131586860.75
+District,gurugram district (haryana),405201286.0,0,131586860.75
+District,thane district (maharashtra),346477174.0,0,131586860.75
+District,indore district (madhya pradesh),339895092.0,0,131586860.75
+District,nashik district (maharashtra),326726159.0,0,131586860.75
+District,visakhapatnam district (andhra pradesh),304675634.0,0,131586860.75
+District,khordha district (odisha),304619745.0,0,131586860.75
+District,mumbai suburban district (maharashtra),281998060.0,0,131586860.75
+District,chhatrapati sambhaji nagar district (maharashtra),277774357.0,0,131586860.75
+District,north twenty four parganas district (west bengal),270929160.0,0,131586860.75
+District,ahmedabad district (gujarat),260700084.0,0,131586860.75
+District,patna district (bihar),252700915.0,0,131586860.75
+District,ntr district (andhra pradesh),237905762.0,0,131586860.75
+District,solapur district (maharashtra),234327059.0,0,131586860.75
+District,bhopal district (madhya pradesh),230703048.0,0,131586860.75
+District,nagpur district (maharashtra),229616391.0,0,131586860.75
+District,tirupati district (andhra pradesh),225322514.0,0,131586860.75
+District,ahilyanagar district (maharashtra),222959472.0,0,131586860.75
+District,ghaziabad district (uttar pradesh),205969183.0,0,131586860.75
+District,surat district (gujarat),201601478.0,0,131586860.75
+District,sangareddy district (telangana),199983054.0,0,131586860.75
+District,guntur district (andhra pradesh),198471270.0,0,131586860.75
+District,lucknow district (uttar pradesh),192163913.0,0,131586860.75
+District,mysuru district (karnataka),183550671.0,0,131586860.75
+District,chennai district (tamil nadu),179679932.0,0,131586860.75
+District,kolkata district (west bengal),178593980.0,0,131586860.75
+District,belagavi district (karnataka),169229045.0,0,131586860.75
+District,sri potti sriramulu nellore district (andhra pradesh),167305685.0,0,131586860.75
+District,faridabad district (haryana),166618683.0,0,131586860.75
+District,south east district (delhi),161160262.0,0,131586860.75
+District,bengaluru rural district (karnataka),158598671.0,0,131586860.75
+District,south west district (delhi),152799651.0,0,131586860.75
+District,kakinada district (andhra pradesh),150675340.0,0,131586860.75
+District,ranchi district (jharkhand),141573465.0,0,131586860.75
+District,purbi champaran district (bihar),140716258.0,0,131586860.75
+District,ananthapuramu district (andhra pradesh),140056538.0,0,131586860.75
+District,central district (delhi),138308624.0,0,131586860.75
+District,east godavari district (andhra pradesh),137797638.0,0,131586860.75
+District,murshidabad district (west bengal),137557474.0,0,131586860.75
+District,jodhpur district (rajasthan),136439834.0,0,131586860.75
+District,raipur district (chhattisgarh),133634746.0,0,131586860.75
+District,raigad district (maharashtra),132572113.0,0,131586860.75
+District,eluru district (andhra pradesh),131965615.0,0,131586860.75
